@@ -1,0 +1,76 @@
+{
+  "common": {
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading…"
+  },
+  "sidebar": {
+    "newIssue": "New Issue",
+    "dashboard": "Dashboard",
+    "inbox": "Inbox",
+    "sectionWork": "Work",
+    "issues": "Issues",
+    "routines": "Routines",
+    "goals": "Goals",
+    "workspaces": "Workspaces",
+    "sectionCompany": "Company",
+    "org": "Org",
+    "skills": "Skills",
+    "costs": "Costs",
+    "activity": "Activity",
+    "settings": "Settings"
+  },
+  "settings": {
+    "language": "Language",
+    "languageDescription": "Choose your preferred display language."
+  },
+  "mobileNav": {
+    "home": "Home",
+    "issues": "Issues",
+    "create": "Create",
+    "agents": "Agents",
+    "inbox": "Inbox",
+    "ariaLabel": "Mobile navigation"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "emptyWelcome": "Welcome to Paperclip. Set up your first company and agent to get started.",
+    "emptyAction": "Get Started",
+    "emptySelectCompany": "Create or select a company to view the dashboard.",
+    "noAgents": "You have no agents.",
+    "createOneHere": "Create one here",
+    "budgetIncident_one": "{{count}} active budget incident",
+    "budgetIncident_other": "{{count}} active budget incidents",
+    "budgetIncidentSummary": "{{paused}} agents paused · {{pausedProjects}} projects paused · {{approvals}} pending budget approvals",
+    "openBudgets": "Open budgets",
+    "metric": {
+      "agentsEnabled": "Agents Enabled",
+      "agentsRunning": "{{count}} running",
+      "agentsPaused": "{{count}} paused",
+      "agentsErrors": "{{count}} errors",
+      "tasksInProgress": "Tasks In Progress",
+      "tasksOpen": "{{count}} open",
+      "tasksBlocked": "{{count}} blocked",
+      "monthSpend": "Month Spend",
+      "monthBudgetUsage": "{{percent}}% of {{budget}} budget",
+      "monthBudgetUnlimited": "Unlimited budget",
+      "pendingApprovals": "Pending Approvals",
+      "approvalsBudgetOverrides": "{{count}} budget overrides awaiting board review",
+      "approvalsAwaitingBoard": "Awaiting board review"
+    },
+    "chart": {
+      "runActivity": "Run Activity",
+      "issuesByPriority": "Issues by Priority",
+      "issuesByStatus": "Issues by Status",
+      "successRate": "Success Rate",
+      "last14Days": "Last 14 days"
+    },
+    "recentActivity": "Recent Activity",
+    "recentTasks": "Recent Tasks",
+    "noTasksYet": "No tasks yet."
+  }
+}

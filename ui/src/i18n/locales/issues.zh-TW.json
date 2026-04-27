@@ -1,0 +1,188 @@
+{
+  "issues": {
+    "breadcrumb": "工單",
+    "list": {
+      "selectCompany": "請選擇一間公司以檢視工單。"
+    },
+    "detail": {
+      "fallbackBreadcrumb": "工單",
+      "loadEarlierComments": "載入較早的留言",
+      "loadingEarlierComments": "正在載入較早的留言...",
+      "noActivityYet": "尚無活動。",
+      "costSummary": "成本摘要",
+      "noCostData": "尚無成本資料。",
+      "tokens": "Token {{total}}",
+      "tokensBreakdown": "（輸入 {{input}}、輸出 {{output}}）",
+      "tokensBreakdownCached": "（輸入 {{input}}、輸出 {{output}}、快取 {{cached}}）",
+      "actor": {
+        "system": "系統",
+        "board": "董事會",
+        "unknown": "未知"
+      },
+      "header": {
+        "live": "即時",
+        "routine": "例行任務",
+        "noProject": "未指定專案",
+        "labelsMore": "+{{count}}"
+      },
+      "hidden": "此工單已隱藏",
+      "actions": {
+        "copyMarkdown": "將工單複製為 Markdown",
+        "showProperties": "顯示屬性",
+        "properties": "屬性",
+        "moreActions": "更多工單操作",
+        "archiveFromInbox": "從收件匣封存",
+        "backToInbox": "返回收件匣",
+        "moreActionsAria": "更多操作",
+        "copyAsMarkdownMenu": "複製為 Markdown",
+        "hideThisIssue": "隱藏此工單",
+        "hideThisIssueTitle": "隱藏此工單"
+      },
+      "subtree": {
+        "pauseActive": "子樹暫停已啟用。",
+        "pauseDescription": "根節點與子節點的執行將維持暫停直到恢復。人類留言仍可喚醒受指派者進行分流。",
+        "descendantsHeld_one": "{{count}} 個子工單暫停中",
+        "descendantsHeld_other": "{{count}} 個子工單暫停中",
+        "startedAt": " · 自 {{relative}} 開始",
+        "resume": "恢復子樹",
+        "resumeMenu": "恢復子樹",
+        "viewAffected": "檢視受影響項目（{{count}}）",
+        "cancelMenu": "取消子樹...",
+        "pauseMenu": "暫停子樹...",
+        "restoreMenu": "還原子樹...",
+        "pausedByAncestorPrefix": "此工單因上層工單而暫停",
+        "pausedByAncestorSuffix": "。請從根工單恢復以繼續延遲的工作。",
+        "pausedBadge": "已暫停",
+        "modeLabel": {
+          "pause": "暫停子樹",
+          "resume": "恢復子樹",
+          "cancel": "取消子樹",
+          "restore": "還原子樹"
+        },
+        "modeHelp": {
+          "pause": "暫停此工單子樹中所有進行中的執行，直到明確恢復為止。",
+          "resume": "釋放現有的子樹暫停鎖，讓被擱置的工作得以繼續。",
+          "cancel": "取消此子樹中所有未完成的工單，並盡可能停止排隊或執行中的工作。",
+          "restore": "還原由此子樹操作所取消的工單，讓工作得以恢復。"
+        },
+        "previewError": {
+          "forbidden": "僅董事會使用者可預覽子樹控制。",
+          "stale": "子樹鎖定狀態已變更，預覽資料已過時。請重試以更新。",
+          "invalid": "目前所選工單無法執行此子樹操作。",
+          "fallback": "無法載入預覽。"
+        },
+        "noPauseHoldToResume": "目前沒有可恢復的子樹暫停鎖。",
+        "toast": {
+          "resumed": "子樹已恢復",
+          "paused": "子樹已暫停",
+          "applied": "已套用 {{label}}",
+          "releaseFallback": "已釋放現有的子樹暫停鎖。",
+          "pauseBody_one": "子樹已暫停，已取消 {{count}} 次執行。",
+          "pauseBody_other": "子樹已暫停，已取消 {{count}} 次執行。",
+          "controlAppliedFallback": "已套用子樹控制。",
+          "applyError": "無法套用子樹控制",
+          "tryAgain": "請再試一次。"
+        },
+        "dialog": {
+          "destructiveWarning": "取消子樹是不可逆的操作。未完成的工單會被標記為已取消，執行中或排隊中的工作會盡可能被中斷。",
+          "reasonLabel": "原因（選填）",
+          "reasonPlaceholder": "請說明為何要套用此子樹控制...",
+          "wakeAgents": "喚醒受影響的代理人（{{count}}）",
+          "wakeAgentsNone": "此預覽中沒有可喚醒的指派代理人。",
+          "wakeAgentsHint": "操作完成後喚醒已指派的代理人。",
+          "cancelConfirm": "我了解此操作將取消 {{count}} 個工單。",
+          "retryPreview": "重新預覽",
+          "previewUnavailable": "預覽無法使用。",
+          "complete": "已完成",
+          "close": "關閉",
+          "applying": "套用中...",
+          "primary": {
+            "pause": "暫停並停止工作",
+            "cancel": "取消 {{count}} 個工單",
+            "restore": "還原 {{count}} 個工單",
+            "resume": "恢復子樹"
+          }
+        }
+      },
+      "title": {
+        "placeholder": "新增描述..."
+      },
+      "subIssues": {
+        "heading": "子工單",
+        "newSubIssue": "新增子工單",
+        "createLabel": "子工單"
+      },
+      "attachments": {
+        "heading": "附件",
+        "uploadFull": "上傳附件",
+        "uploadShort": "上傳",
+        "uploading": "上傳中...",
+        "deletePrompt": "確定要刪除？",
+        "deleteYes": "是",
+        "deleteNo": "否",
+        "deleteAttachment": "刪除附件",
+        "fallbackName": "附件",
+        "errors": {
+          "uploadFailed": "上傳失敗",
+          "documentImportFailed": "文件匯入失敗",
+          "deleteFailed": "刪除失敗",
+          "noCompanySelected": "未選取公司"
+        }
+      },
+      "tabs": {
+        "chat": "聊天",
+        "activity": "活動",
+        "relatedWork": "相關工作"
+      },
+      "composer": {
+        "pausedHintAssigned": "送出此留言將會喚醒 {{name}} 進行分流，子樹仍維持暫停。",
+        "pausedHintAssignee": "受指派者",
+        "pausedHintNoAssignee": "請指派代理人以便在子樹暫停期間喚醒他們進行分流。",
+        "me": "我"
+      },
+      "toast": {
+        "issueUpdateFailed": "工單更新失敗",
+        "issueUpdateFailedBody": "無法儲存工單變更",
+        "subIssueUpdateFailedBody": "無法儲存子工單變更",
+        "approvalApproved": "已核准審核項目",
+        "approvalRejected": "已拒絕審核項目",
+        "approvalFailed": "核准失敗",
+        "rejectionFailed": "拒絕失敗",
+        "approvalFailedBody": "無法更新審核項目",
+        "commentFailed": "留言失敗",
+        "commentFailedBody": "無法送出留言",
+        "cancelFailed": "取消失敗",
+        "cancelFailedBody": "無法取消已排隊的留言",
+        "interruptRequested": "已要求中斷",
+        "interruptRequestedBody": "進行中的執行正在停止，排隊中的留言可以接續處理。",
+        "interruptFailed": "中斷失敗",
+        "interruptFailedBody": "無法中斷進行中的執行",
+        "queuedCommentCanceled": "已取消排隊中的留言",
+        "queuedCommentCanceledBody": "排隊中的訊息已還原至撰寫框。",
+        "feedbackSavedShareFuture": "已儲存意見回饋。未來投票會分享",
+        "feedbackSavedLocalFuture": "已儲存意見回饋。未來投票會保留在本機",
+        "feedbackSavedSharingEnabled": "已儲存意見回饋並啟用分享",
+        "feedbackSaved": "已儲存意見回饋",
+        "feedbackSaveFailed": "意見回饋儲存失敗",
+        "feedbackSaveFailedFallback": "未知錯誤",
+        "issueArchived": "工單已從收件匣封存",
+        "archiveFailed": "封存失敗",
+        "archiveFailedBody": "無法從收件匣封存此工單",
+        "copiedToClipboard": "已複製至剪貼簿",
+        "acceptFailed": "接受失敗",
+        "acceptFailedBody": "無法接受建議的任務",
+        "rejectFailed": "拒絕失敗",
+        "rejectFailedBody": "無法拒絕建議的任務",
+        "answersSubmitted": "已送出回答",
+        "submitFailed": "送出失敗",
+        "submitFailedBody": "無法送出回答",
+        "requestConfirmed": "已確認請求",
+        "requestDeclined": "已拒絕請求",
+        "suggestionRejected": "已拒絕建議",
+        "tasksAcceptedSkipped_one": "已接受 {{created}} 份草稿，略過 {{skipped}} 份",
+        "tasksAcceptedSkipped_other": "已接受 {{created}} 份草稿，略過 {{skipped}} 份",
+        "suggestedTasksAccepted": "已接受建議的任務"
+      }
+    }
+  }
+}

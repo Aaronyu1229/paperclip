@@ -1,0 +1,306 @@
+{
+  "settingsPages": {
+    "common": {
+      "instanceSettingsBreadcrumb": "實例設定",
+      "company": "公司",
+      "settings": "設定"
+    },
+    "company": {
+      "title": "公司設定",
+      "noCompanySelected": "尚未選擇公司，請從上方切換器選擇一間公司。",
+      "sections": {
+        "general": "一般",
+        "appearance": "外觀",
+        "environments": "執行環境",
+        "hiring": "招募",
+        "invites": "邀請",
+        "companyPackages": "公司套件",
+        "dangerZone": "危險區域"
+      },
+      "fields": {
+        "companyName": {
+          "label": "公司名稱",
+          "hint": "公司顯示用的名稱。"
+        },
+        "description": {
+          "label": "描述",
+          "hint": "選填，顯示於公司資料中。",
+          "placeholder": "選填的公司描述"
+        },
+        "logo": {
+          "label": "標誌",
+          "hint": "上傳 PNG、JPEG、WEBP、GIF 或 SVG 標誌圖片。",
+          "removing": "移除中...",
+          "remove": "移除標誌",
+          "uploadFailed": "標誌上傳失敗",
+          "uploading": "標誌上傳中..."
+        },
+        "brandColor": {
+          "label": "品牌色彩",
+          "hint": "設定公司圖示的色調，留空將自動產生顏色。",
+          "placeholder": "自動",
+          "clear": "清除"
+        }
+      },
+      "save": {
+        "saving": "儲存中...",
+        "saveChanges": "儲存變更",
+        "saved": "已儲存",
+        "failedToSave": "儲存失敗"
+      },
+      "environments": {
+        "intro": "執行環境選項與代理人預設使用相同的轉接器支援矩陣。SSH 對遠端代管的轉接器一律可用，沙盒環境僅在已安裝可執行的沙盒 Provider 外掛時才會出現。",
+        "captionSupport": "依轉接器顯示的執行環境支援度",
+        "table": {
+          "adapter": "轉接器",
+          "local": "本機",
+          "ssh": "SSH",
+          "sandbox": "沙盒",
+          "yes": "是",
+          "no": "否"
+        },
+        "noEnvironments": "這間公司尚未儲存任何執行環境。",
+        "sshHostFallback": "SSH 主機",
+        "userFallback": "使用者",
+        "sandboxProviderFallback": "沙盒",
+        "sandboxProviderSummary": "{{displayName}} 沙盒 Provider",
+        "localHostNote": "在這台 Paperclip 主機上執行。",
+        "testing": "測試中...",
+        "testConnection": "測試連線",
+        "testProvider": "測試 Provider",
+        "editing": "編輯中",
+        "edit": "編輯",
+        "editEnvironment": "編輯執行環境",
+        "addEnvironment": "新增執行環境",
+        "form": {
+          "name": {
+            "label": "名稱",
+            "hint": "提供給操作者識別此執行目標的名稱。"
+          },
+          "description": {
+            "label": "描述",
+            "hint": "選填，說明這台機器的用途。"
+          },
+          "driver": {
+            "label": "驅動方式",
+            "hint": "Local 在本主機執行；SSH 儲存遠端機器目標；Sandbox 在共用環境介面上儲存外掛 Provider 的設定。",
+            "options": {
+              "ssh": "SSH",
+              "sandbox": "沙盒",
+              "local": "本機"
+            }
+          },
+          "host": {
+            "label": "主機",
+            "hint": "遠端機器的 DNS 名稱或 IP 位址。"
+          },
+          "port": {
+            "label": "連接埠",
+            "hint": "預設為 22。"
+          },
+          "username": {
+            "label": "使用者名稱",
+            "hint": "SSH 登入使用者。"
+          },
+          "remoteWorkspacePath": {
+            "label": "遠端工作目錄路徑",
+            "hint": "Paperclip 在 SSH 連線測試時會驗證的絕對路徑。"
+          },
+          "privateKey": {
+            "label": "私鑰",
+            "hint": "選填的 PEM 私鑰。留空則使用伺服器的 SSH agent 或預設 keychain。",
+            "noSecret": "未使用已儲存的密鑰"
+          },
+          "knownHosts": {
+            "label": "已知主機",
+            "hint": "選填的 known_hosts 內容，啟用嚴格主機金鑰檢查時會使用。"
+          },
+          "strictHostKeyChecking": {
+            "label": "嚴格主機金鑰檢查",
+            "hint": "建議保持開啟，除非你刻意要在探測時停用主機金鑰驗證。"
+          },
+          "provider": {
+            "label": "Provider",
+            "hint": "已安裝且可執行的沙盒 Provider 外掛會顯示於此。"
+          },
+          "noConfigFields": "此 Provider 沒有額外的設定欄位。"
+        },
+        "buttons": {
+          "saving": "儲存中...",
+          "creating": "建立中...",
+          "saveEnvironment": "儲存執行環境",
+          "createEnvironment": "建立執行環境",
+          "cancel": "取消",
+          "testDraft": "測試草稿",
+          "testingDraft": "測試中..."
+        },
+        "errors": {
+          "saveFailed": "執行環境儲存失敗",
+          "probeFailed": "執行環境探測失敗。",
+          "saveToastFailedTitle": "儲存執行環境失敗",
+          "saveToastFailedBody": "執行環境儲存失敗。",
+          "probeToastPassedTitle": "執行環境探測成功",
+          "probeToastFailedTitle": "執行環境探測失敗",
+          "draftPassedTitle": "草稿探測成功",
+          "draftFailedTitle": "草稿探測失敗",
+          "createdTitle": "已建立執行環境",
+          "updatedTitle": "已更新執行環境",
+          "readyBody": "{{name}} 已就緒。"
+        }
+      },
+      "hiring": {
+        "requireBoardApproval": {
+          "label": "新進代理人需經董事會核准",
+          "hint": "新雇用的代理人會保持待審狀態，直到董事會核准。"
+        }
+      },
+      "invites": {
+        "intro": "產生 OpenClaw 代理人邀請片段。",
+        "introHint": "建立短期有效的 OpenClaw 代理人邀請，並產生可直接複製的提示。",
+        "generating": "產生中...",
+        "generate": "產生 OpenClaw 邀請提示",
+        "snippetTitle": "OpenClaw 邀請提示",
+        "copied": "已複製",
+        "copySnippet": "複製片段",
+        "copiedSnippet": "已複製片段",
+        "createFailed": "邀請建立失敗"
+      },
+      "packages": {
+        "description": "匯入與匯出已移至專屬頁面，可從",
+        "orgChart": "組織圖",
+        "headerSuffix": "頁首前往。",
+        "export": "匯出",
+        "import": "匯入"
+      },
+      "dangerZone": {
+        "description": "封存此公司可使其從側邊欄隱藏，並寫入資料庫。",
+        "confirm": "確定要封存公司「{{name}}」？封存後將從側邊欄隱藏。",
+        "archiving": "封存中...",
+        "alreadyArchived": "已封存",
+        "archive": "封存公司",
+        "archiveFailed": "封存公司失敗"
+      }
+    },
+    "instance": {
+      "general": {
+        "breadcrumb": "一般",
+        "title": "一般",
+        "description": "設定整個實例的偏好，包含日誌顯示、鍵盤快捷鍵、備份保留與資料分享。",
+        "loading": "載入一般設定中...",
+        "loadFailed": "載入一般設定失敗。",
+        "updateFailed": "更新一般設定失敗。",
+        "signOutFailed": "登出失敗。",
+        "deployment": {
+          "title": "部署與認證",
+          "localTrusted": "本機信任模式針對本機操作者最佳化。瀏覽器請求會以本機董事會身分執行，且不需登入。",
+          "publicAuth": "公開認證模式需要登入才能存取董事會，適用於公開網址。",
+          "privateAuth": "私有認證模式需要登入，適用於 LAN、VPN 或其他私有網路部署。",
+          "authReady": "認證就緒度",
+          "ready": "就緒",
+          "notReady": "尚未就緒",
+          "bootstrapStatus": "啟動狀態",
+          "setupRequired": "需要初始設定",
+          "bootstrapInvite": "啟動邀請",
+          "active": "啟用中",
+          "none": "無"
+        },
+        "censor": {
+          "title": "在日誌中遮蔽使用者名稱",
+          "description": "在使用者目錄路徑與類似的操作者可見日誌輸出中隱藏使用者名稱片段。直接出現在路徑外的使用者名稱目前尚未在即時逐字稿視圖中遮蔽。預設為關閉。",
+          "ariaLabel": "切換日誌中遮蔽使用者名稱"
+        },
+        "shortcuts": {
+          "title": "鍵盤快捷鍵",
+          "description": "啟用應用程式鍵盤快捷鍵，包含收件匣導覽以及建立議題或切換面板等全域快捷鍵。預設為關閉。",
+          "ariaLabel": "切換鍵盤快捷鍵"
+        },
+        "backup": {
+          "title": "備份保留",
+          "description": "設定自動資料庫備份的保留時間。備份大約每小時執行一次並使用 gzip 壓縮。在日備份範圍內會保留所有備份；超過範圍後，每週與每月各保留一個備份。",
+          "daily": "每日",
+          "weekly": "每週",
+          "monthly": "每月",
+          "days": "{{count}} 天",
+          "week_one": "1 週",
+          "week_other": "{{count}} 週",
+          "month_one": "1 個月",
+          "month_other": "{{count}} 個月"
+        },
+        "feedback": {
+          "title": "AI 回饋分享",
+          "description": "控制按讚與倒讚票數是否可以將投票的 AI 輸出傳送至 Paperclip Labs。票數一律會儲存於本機。",
+          "termsLink": "閱讀我們的服務條款",
+          "noDefault": "尚未儲存預設值。下一次按讚或倒讚時會詢問一次，並將答案儲存於此。",
+          "alwaysAllow": "一律允許",
+          "alwaysAllowDescription": "自動分享投票的 AI 輸出。",
+          "dontAllow": "不允許",
+          "dontAllowDescription": "投票的 AI 輸出僅保留在本機。",
+          "devNote": "如要在本機開發環境重新測試首次提示，請從此實例的 <code>instance_settings.general</code> JSON 列中移除 <code>feedbackDataSharingPreference</code> 鍵，或將其設回 <code>\"prompt\"</code>。未設定與 <code>\"prompt\"</code> 都代表尚未選擇預設值。"
+        },
+        "signOut": {
+          "title": "登出",
+          "description": "從這個 Paperclip 實例登出，系統會將你導向登入頁面。",
+          "signingOut": "登出中...",
+          "signOut": "登出"
+        }
+      },
+      "scheduler": {
+        "breadcrumb": "心跳",
+        "title": "排程心跳",
+        "description": "顯示在你所有公司中啟用計時心跳的代理人。",
+        "loading": "載入排程心跳中...",
+        "loadFailed": "載入排程心跳失敗。",
+        "updateFailed": "更新心跳失敗。",
+        "disableAllFailed": "停用所有心跳失敗。",
+        "active": "啟用中",
+        "disabled": "已停用",
+        "company_one": "間公司",
+        "company_other": "間公司",
+        "disableAll": "全部停用",
+        "disabling": "停用中...",
+        "confirmDisableAll_one": "要停用全部 {{count}} 位啟用中代理人的計時心跳嗎？",
+        "confirmDisableAll_other": "要停用全部 {{count}} 位啟用中代理人的計時心跳嗎？",
+        "disableSingleFailed": "停用 1 個計時心跳失敗：{{detail}}",
+        "disableManyFailed": "在 {{total}} 個計時心跳中有 {{failed}} 個停用失敗。第一個錯誤：{{detail}}",
+        "noHeartbeats": "目前沒有符合條件的排程心跳。",
+        "on": "開",
+        "off": "關",
+        "never": "從未",
+        "fullAgentConfig": "完整代理人設定",
+        "disableTimer": "停用計時心跳",
+        "enableTimer": "啟用計時心跳",
+        "savingShort": "..."
+      }
+    },
+    "profile": {
+      "breadcrumb": "個人資料",
+      "title": "個人資料",
+      "description": "控制你的帳號在側邊欄與其他董事會介面中的顯示方式。",
+      "loading": "載入個人資料中...",
+      "loadFailed": "載入個人資料失敗。",
+      "updateFailed": "更新個人資料失敗。",
+      "uploadFailed": "上傳頭像失敗。",
+      "removeFailed": "移除頭像失敗。",
+      "selectCompanyFirst": "請先選擇公司，再上傳個人資料頭像。",
+      "boardFallback": "Board",
+      "noEmail": "未設定電子郵件",
+      "uploadHintWithCompany": "存放於 {{name}} 的 Paperclip 檔案儲存空間。",
+      "uploadHintNoCompany": "請選擇公司以將頭像上傳至 Paperclip 儲存空間。",
+      "clickAvatar": "點擊頭像可上傳新圖片。",
+      "changePhoto": "更換照片",
+      "uploadPhoto": "上傳照片",
+      "remove": "移除",
+      "displayName": {
+        "label": "顯示名稱",
+        "placeholder": "Board",
+        "hint": "會顯示於側邊欄帳號頁尾以及留言作者區塊。"
+      },
+      "email": {
+        "label": "電子郵件",
+        "hint": "電子郵件由認證 session 管理，此處為唯讀。"
+      },
+      "saveProfile": "儲存個人資料",
+      "saving": "儲存中..."
+    }
+  }
+}

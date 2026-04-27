@@ -1,0 +1,76 @@
+{
+  "common": {
+    "search": "搜尋",
+    "cancel": "取消",
+    "save": "儲存",
+    "delete": "刪除",
+    "edit": "編輯",
+    "close": "關閉",
+    "loading": "載入中…"
+  },
+  "sidebar": {
+    "newIssue": "新增工單",
+    "dashboard": "儀表板",
+    "inbox": "收件匣",
+    "sectionWork": "工作",
+    "issues": "工單",
+    "routines": "例行任務",
+    "goals": "目標",
+    "workspaces": "工作區",
+    "sectionCompany": "公司",
+    "org": "組織",
+    "skills": "技能",
+    "costs": "成本",
+    "activity": "活動",
+    "settings": "設定"
+  },
+  "settings": {
+    "language": "語言",
+    "languageDescription": "選擇你偏好的顯示語言。"
+  },
+  "mobileNav": {
+    "home": "首頁",
+    "issues": "工單",
+    "create": "新增",
+    "agents": "代理",
+    "inbox": "收件匣",
+    "ariaLabel": "手機導覽"
+  },
+  "dashboard": {
+    "title": "儀表板",
+    "emptyWelcome": "歡迎使用 Paperclip。建立你的第一間公司與代理人即可開始。",
+    "emptyAction": "開始使用",
+    "emptySelectCompany": "建立或選擇一間公司以檢視儀表板。",
+    "noAgents": "你目前沒有任何代理人。",
+    "createOneHere": "點此建立",
+    "budgetIncident_one": "{{count}} 件進行中預算事件",
+    "budgetIncident_other": "{{count}} 件進行中預算事件",
+    "budgetIncidentSummary": "{{paused}} 個代理人暫停 · {{pausedProjects}} 個專案暫停 · {{approvals}} 件預算審核待辦",
+    "openBudgets": "開啟預算頁",
+    "metric": {
+      "agentsEnabled": "已啟用代理",
+      "agentsRunning": "{{count}} 個執行中",
+      "agentsPaused": "{{count}} 個暫停",
+      "agentsErrors": "{{count}} 個錯誤",
+      "tasksInProgress": "進行中任務",
+      "tasksOpen": "{{count}} 個開啟",
+      "tasksBlocked": "{{count}} 個阻塞",
+      "monthSpend": "本月支出",
+      "monthBudgetUsage": "已用預算 {{percent}}%（共 {{budget}}）",
+      "monthBudgetUnlimited": "無預算上限",
+      "pendingApprovals": "待審核項目",
+      "approvalsBudgetOverrides": "{{count}} 件預算覆寫待董事會審核",
+      "approvalsAwaitingBoard": "待董事會審核"
+    },
+    "chart": {
+      "runActivity": "執行活動",
+      "issuesByPriority": "工單（依優先級）",
+      "issuesByStatus": "工單（依狀態）",
+      "successRate": "成功率",
+      "last14Days": "近 14 天"
+    },
+    "recentActivity": "最近活動",
+    "recentTasks": "最近任務",
+    "noTasksYet": "尚無任務。"
+  }
+}

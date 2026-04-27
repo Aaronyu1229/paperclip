@@ -1,0 +1,188 @@
+{
+  "issues": {
+    "breadcrumb": "Issues",
+    "list": {
+      "selectCompany": "Select a company to view issues."
+    },
+    "detail": {
+      "fallbackBreadcrumb": "Issue",
+      "loadEarlierComments": "Load earlier comments",
+      "loadingEarlierComments": "Loading earlier comments...",
+      "noActivityYet": "No activity yet.",
+      "costSummary": "Cost Summary",
+      "noCostData": "No cost data yet.",
+      "tokens": "Tokens {{total}}",
+      "tokensBreakdown": "(in {{input}}, out {{output}})",
+      "tokensBreakdownCached": "(in {{input}}, out {{output}}, cached {{cached}})",
+      "actor": {
+        "system": "System",
+        "board": "Board",
+        "unknown": "Unknown"
+      },
+      "header": {
+        "live": "Live",
+        "routine": "Routine",
+        "noProject": "No project",
+        "labelsMore": "+{{count}}"
+      },
+      "hidden": "This issue is hidden",
+      "actions": {
+        "copyMarkdown": "Copy issue as markdown",
+        "showProperties": "Show properties",
+        "properties": "Properties",
+        "moreActions": "More issue actions",
+        "archiveFromInbox": "Archive from inbox",
+        "backToInbox": "Back to inbox",
+        "moreActionsAria": "More actions",
+        "copyAsMarkdownMenu": "Copy as markdown",
+        "hideThisIssue": "Hide this issue",
+        "hideThisIssueTitle": "Hide this Issue"
+      },
+      "subtree": {
+        "pauseActive": "Subtree pause is active.",
+        "pauseDescription": "Root and descendant execution is held until resume. Human comments can still wake assignees for triage.",
+        "descendantsHeld_one": "{{count}} descendant held",
+        "descendantsHeld_other": "{{count}} descendants held",
+        "startedAt": " · started {{relative}}",
+        "resume": "Resume subtree",
+        "resumeMenu": "Resume subtree",
+        "viewAffected": "View affected ({{count}})",
+        "cancelMenu": "Cancel subtree...",
+        "pauseMenu": "Pause subtree...",
+        "restoreMenu": "Restore subtree...",
+        "pausedByAncestorPrefix": "This issue is paused by ancestor",
+        "pausedByAncestorSuffix": ". Resume from the root issue to deliver deferred work.",
+        "pausedBadge": "Paused",
+        "modeLabel": {
+          "pause": "Pause subtree",
+          "resume": "Resume subtree",
+          "cancel": "Cancel subtree",
+          "restore": "Restore subtree"
+        },
+        "modeHelp": {
+          "pause": "Pause active execution in this issue subtree until an explicit resume.",
+          "resume": "Release the active subtree pause hold so held work can continue.",
+          "cancel": "Cancel non-terminal issues in this subtree and stop queued/running work where possible.",
+          "restore": "Restore issues cancelled by this subtree operation so work can resume."
+        },
+        "previewError": {
+          "forbidden": "Only board users can preview subtree controls.",
+          "stale": "Preview is stale because subtree hold state changed. Retry to refresh.",
+          "invalid": "This subtree action is currently invalid for the selected issues.",
+          "fallback": "Unable to load preview."
+        },
+        "noPauseHoldToResume": "No active subtree pause hold is available to resume.",
+        "toast": {
+          "resumed": "Subtree resumed",
+          "paused": "Subtree paused",
+          "applied": "{{label}} applied",
+          "releaseFallback": "Active subtree pause released.",
+          "pauseBody_one": "Subtree paused. {{count}} run cancelled.",
+          "pauseBody_other": "Subtree paused. {{count}} runs cancelled.",
+          "controlAppliedFallback": "Subtree control applied.",
+          "applyError": "Unable to apply subtree control",
+          "tryAgain": "Please try again."
+        },
+        "dialog": {
+          "destructiveWarning": "Cancelling a subtree is destructive. Non-terminal issues will be marked cancelled, and running or queued work will be interrupted where possible.",
+          "reasonLabel": "Reason (optional)",
+          "reasonPlaceholder": "Explain why this subtree control is being applied...",
+          "wakeAgents": "Wake affected agents ({{count}})",
+          "wakeAgentsNone": "No assigned agents are eligible to wake from this preview.",
+          "wakeAgentsHint": "Wake assigned agents after this operation completes.",
+          "cancelConfirm": "I understand this will cancel {{count}} issues.",
+          "retryPreview": "Retry preview",
+          "previewUnavailable": "Preview unavailable.",
+          "complete": "Complete",
+          "close": "Close",
+          "applying": "Applying...",
+          "primary": {
+            "pause": "Pause and stop work",
+            "cancel": "Cancel {{count}} issues",
+            "restore": "Restore {{count}} issues",
+            "resume": "Resume subtree"
+          }
+        }
+      },
+      "title": {
+        "placeholder": "Add a description..."
+      },
+      "subIssues": {
+        "heading": "Sub-issues",
+        "newSubIssue": "New Sub-issue",
+        "createLabel": "Sub-issue"
+      },
+      "attachments": {
+        "heading": "Attachments",
+        "uploadFull": "Upload attachment",
+        "uploadShort": "Upload",
+        "uploading": "Uploading...",
+        "deletePrompt": "Delete?",
+        "deleteYes": "Yes",
+        "deleteNo": "No",
+        "deleteAttachment": "Delete attachment",
+        "fallbackName": "attachment",
+        "errors": {
+          "uploadFailed": "Upload failed",
+          "documentImportFailed": "Document import failed",
+          "deleteFailed": "Delete failed",
+          "noCompanySelected": "No company selected"
+        }
+      },
+      "tabs": {
+        "chat": "Chat",
+        "activity": "Activity",
+        "relatedWork": "Related work"
+      },
+      "composer": {
+        "pausedHintAssigned": "Sending this comment will wake {{name}} for triage while the subtree remains paused.",
+        "pausedHintAssignee": "the assignee",
+        "pausedHintNoAssignee": "Assign an agent to wake them for triage while the subtree remains paused.",
+        "me": "Me"
+      },
+      "toast": {
+        "issueUpdateFailed": "Issue update failed",
+        "issueUpdateFailedBody": "Unable to save issue changes",
+        "subIssueUpdateFailedBody": "Unable to save sub-issue changes",
+        "approvalApproved": "Approval approved",
+        "approvalRejected": "Approval rejected",
+        "approvalFailed": "Approval failed",
+        "rejectionFailed": "Rejection failed",
+        "approvalFailedBody": "Unable to update approval",
+        "commentFailed": "Comment failed",
+        "commentFailedBody": "Unable to post comment",
+        "cancelFailed": "Cancel failed",
+        "cancelFailedBody": "Unable to cancel the queued comment",
+        "interruptRequested": "Interrupt requested",
+        "interruptRequestedBody": "The active run is stopping so queued comments can continue next.",
+        "interruptFailed": "Interrupt failed",
+        "interruptFailedBody": "Unable to interrupt the active run",
+        "queuedCommentCanceled": "Queued comment canceled",
+        "queuedCommentCanceledBody": "The queued message was restored to the composer.",
+        "feedbackSavedShareFuture": "Feedback saved. Future votes will share",
+        "feedbackSavedLocalFuture": "Feedback saved. Future votes will stay local",
+        "feedbackSavedSharingEnabled": "Feedback saved and sharing enabled",
+        "feedbackSaved": "Feedback saved",
+        "feedbackSaveFailed": "Failed to save feedback",
+        "feedbackSaveFailedFallback": "Unknown error",
+        "issueArchived": "Issue archived from inbox",
+        "archiveFailed": "Archive failed",
+        "archiveFailedBody": "Unable to archive this issue from the inbox",
+        "copiedToClipboard": "Copied to clipboard",
+        "acceptFailed": "Accept failed",
+        "acceptFailedBody": "Unable to accept the suggested tasks",
+        "rejectFailed": "Reject failed",
+        "rejectFailedBody": "Unable to reject the suggested tasks",
+        "answersSubmitted": "Answers submitted",
+        "submitFailed": "Submit failed",
+        "submitFailedBody": "Unable to submit answers",
+        "requestConfirmed": "Request confirmed",
+        "requestDeclined": "Request declined",
+        "suggestionRejected": "Suggestion rejected",
+        "tasksAcceptedSkipped_one": "Accepted {{created}} draft and skipped {{skipped}}",
+        "tasksAcceptedSkipped_other": "Accepted {{created}} drafts and skipped {{skipped}}",
+        "suggestedTasksAccepted": "Suggested tasks accepted"
+      }
+    }
+  }
+}
