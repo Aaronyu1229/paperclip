@@ -1,0 +1,256 @@
+{
+  "sharedUi": {
+    "breadcrumbBar": {
+      "openSidebar": "開啟側欄"
+    },
+    "commandPalette": {
+      "placeholder": "搜尋工單、代理人、專案...",
+      "noResults": "找不到結果。",
+      "headings": {
+        "actions": "動作",
+        "pages": "頁面",
+        "issues": "工單",
+        "agents": "代理人",
+        "projects": "專案"
+      },
+      "createNewIssue": "建立新工單",
+      "createNewAgent": "建立新代理人",
+      "createNewProject": "建立新專案",
+      "pages": {
+        "dashboard": "儀表板",
+        "inbox": "收件匣",
+        "issues": "工單",
+        "projects": "專案",
+        "goals": "目標",
+        "agents": "代理人",
+        "costs": "成本",
+        "activity": "活動"
+      }
+    },
+    "companyRail": {
+      "addCompany": "新增公司"
+    },
+    "companySettingsSidebar": {
+      "fallbackCompany": "公司",
+      "title": "公司設定",
+      "nav": {
+        "general": "一般",
+        "access": "存取權限",
+        "invites": "邀請"
+      }
+    },
+    "companySwitcher": {
+      "selectCompany": "選擇公司",
+      "companies": "公司",
+      "noCompanies": "無公司",
+      "companySettings": "公司設定",
+      "manageCompanies": "管理公司"
+    },
+    "copyText": {
+      "copied": "已複製！",
+      "copyFailed": "複製失敗"
+    },
+    "devRestartBanner": {
+      "restartRequired": "需要重新啟動",
+      "autoRestartOn": "自動重啟已開啟",
+      "reasonBackendAndMigrations": "後端檔案已變更，且有待執行的 migration",
+      "reasonPendingMigrations": "待執行的 migration 需要重新啟動",
+      "reasonBackendChanged": "自伺服器啟動後，後端檔案已變更",
+      "updatedSuffix": " · 更新於 {{relative}}",
+      "changedPrefix": "已變更：{{paths}}",
+      "moreSuffix": "，另外 +{{count}} 項",
+      "pendingMigrationsPrefix": "待執行 migration：{{paths}}",
+      "waitingForLiveRuns_one": "等待 {{count}} 個進行中執行完成",
+      "waitingForLiveRuns_other": "等待 {{count}} 個進行中執行完成",
+      "autoRestartTrigger": "實例閒置時將自動重啟",
+      "restartHint": "在目前工作可安全中斷後，執行 <code>pnpm dev:once</code> 重新啟動"
+    },
+    "documentDiffModal": {
+      "title": "差異",
+      "oldBadge": "舊版",
+      "newBadge": "新版",
+      "selectRevision": "選擇版本",
+      "headerOld": "舊",
+      "headerNew": "新",
+      "headerContent": "內容",
+      "loadingRevisions": "載入版本中...",
+      "selectTwoRevisions": "請選擇兩個版本進行比較。",
+      "sameRevision": "兩側為同一版本。",
+      "revisionLabel": "版本 {{number}} — {{relative}} • {{actor}}",
+      "actorBoard": "看板",
+      "actorAgent": "代理人",
+      "actorSystem": "系統"
+    },
+    "filterBar": {
+      "clearAll": "清除全部"
+    },
+    "foldCurtain": {
+      "showMore": "顯示更多",
+      "showLess": "顯示較少"
+    },
+    "imageGalleryModal": {
+      "imageFallback": "圖片",
+      "attachmentAlt": "附件",
+      "download": "下載",
+      "close": "關閉",
+      "previous": "上一張",
+      "next": "下一張"
+    },
+    "inlineEditor": {
+      "clickToEdit": "點擊以編輯...",
+      "autosaving": "自動儲存中...",
+      "saved": "已儲存",
+      "couldNotSave": "無法儲存",
+      "idle": "閒置"
+    },
+    "instanceSidebar": {
+      "title": "實例設定",
+      "nav": {
+        "profile": "個人資料",
+        "general": "一般",
+        "access": "存取權限",
+        "heartbeats": "心跳",
+        "experimental": "實驗性功能",
+        "plugins": "外掛",
+        "adapters": "轉接器"
+      }
+    },
+    "keyboardShortcutsCheatsheet": {
+      "title": "鍵盤快捷鍵",
+      "then": "然後",
+      "escToCloseBefore": "按 ",
+      "escToCloseAfter": " 關閉 · 在文字欄位中快捷鍵將停用",
+      "sections": {
+        "inbox": "收件匣",
+        "issueDetail": "工單詳情",
+        "global": "全域"
+      },
+      "labels": {
+        "moveDown": "往下移動",
+        "moveUp": "往上移動",
+        "collapseSelectedGroup": "收合所選群組",
+        "expandSelectedGroup": "展開所選群組",
+        "openSelectedItem": "開啟選取項目",
+        "archiveItem": "封存項目",
+        "markAsRead": "標記為已讀",
+        "markAsUnread": "標記為未讀",
+        "quickArchiveBackToInbox": "快速封存返回收件匣",
+        "goToInbox": "前往收件匣",
+        "focusCommentComposer": "聚焦留言輸入區",
+        "searchCurrentPage": "搜尋目前頁面或快速搜尋",
+        "newIssue": "新增工單",
+        "toggleSidebar": "切換側欄",
+        "togglePanel": "切換面板",
+        "showKeyboardShortcuts": "顯示鍵盤快捷鍵"
+      }
+    },
+    "layout": {
+      "skipToMainContent": "跳至主要內容",
+      "closeSidebar": "關閉側欄"
+    },
+    "markdownEditor": {
+      "rawSourceNotice": "此 Markdown 無法使用 Rich Editor，改顯示原始內容。",
+      "retryRichEditor": "重試 Rich Editor",
+      "dropFile": "拖放檔案以上傳",
+      "dropImage": "拖放圖片以上傳",
+      "labelProject": "專案",
+      "labelUser": "使用者",
+      "labelSkill": "技能",
+      "imageUploadFailed": "圖片上傳失敗",
+      "richEditorFailedToLoad": "Rich Editor 無法載入內容"
+    },
+    "pathInstructionsModal": {
+      "title": "如何取得完整路徑",
+      "description": "請將絕對路徑（例如 <0>{{example}}</0>）貼到輸入欄位。",
+      "choose": "選擇",
+      "platforms": {
+        "mac": "macOS",
+        "windows": "Windows",
+        "linux": "Linux"
+      },
+      "mac": {
+        "step1": "開啟 Finder，瀏覽到該資料夾。",
+        "step2": "在資料夾上按右鍵（或按住 Control 點擊）。",
+        "step3": "按住 Option (⌥) 鍵 —「拷貝」會變成「拷貝為路徑名稱」。",
+        "step4": "點選「拷貝為路徑名稱」，然後貼到此處。",
+        "tip": "也可以開啟 Terminal，輸入 cd 後將資料夾拖入終端機視窗並按 Enter，再輸入 pwd 查看完整路徑。"
+      },
+      "windows": {
+        "step1": "開啟檔案總管，瀏覽到該資料夾。",
+        "step2": "點選最上方的網址列 — 完整路徑會顯示出來。",
+        "step3": "複製路徑，然後貼到此處。",
+        "tip": "或是按住 Shift 並對資料夾按右鍵，選擇「複製為路徑」。"
+      },
+      "linux": {
+        "step1": "開啟終端機，使用 cd 切換到該目錄。",
+        "step2": "執行 pwd 列出完整路徑。",
+        "step3": "複製輸出並貼到此處。",
+        "tip": "在多數檔案管理器中，按 Ctrl+L 可在網址列中顯示完整路徑。"
+      }
+    },
+    "propertiesPanel": {
+      "title": "屬性"
+    },
+    "scrollToBottom": {
+      "label": "捲動至底部"
+    },
+    "sidebarAccountMenu": {
+      "openAccountMenu": "開啟帳戶選單",
+      "fallbackName": "看板",
+      "signedIn": "已登入",
+      "localBoard": "本機工作區看板",
+      "badgeAccount": "帳戶",
+      "badgeLocal": "本機",
+      "version": "Paperclip v{{version}}",
+      "viewProfile": "檢視個人檔案",
+      "viewProfileDescription": "開啟你的活動、任務與使用紀錄。",
+      "editProfile": "編輯個人檔案",
+      "editProfileDescription": "更新你的顯示名稱與頭像。",
+      "instanceSettings": "實例設定",
+      "instanceSettingsDescription": "回到你最後開啟的設定頁面。",
+      "documentation": "說明文件",
+      "documentationDescription": "在新分頁開啟 Paperclip 文件。",
+      "switchToLight": "切換為淺色模式",
+      "switchToDark": "切換為深色模式",
+      "appearanceDescription": "切換應用程式外觀。",
+      "signOut": "登出",
+      "signingOut": "登出中...",
+      "signOutDescription": "結束此瀏覽器工作階段。"
+    },
+    "sidebarAgents": {
+      "title": "代理人",
+      "newAgent": "新增代理人",
+      "agentPausedByBudget": "代理人因預算而暫停",
+      "liveCount": "{{count}} 個進行中"
+    },
+    "sidebarCompanyMenu": {
+      "fallbackCompanyName": "公司",
+      "selectCompany": "選擇公司",
+      "openMenu": "開啟公司選單",
+      "openCompanyMenu": "開啟 {{name}} 選單",
+      "invitePeople": "邀請成員",
+      "invitePeopleTo": "邀請成員加入 {{name}}",
+      "companySettings": "公司設定",
+      "signOut": "登出",
+      "signingOut": "登出中..."
+    },
+    "sidebarProjects": {
+      "title": "專案",
+      "newProject": "新增專案",
+      "projectPausedByBudget": "專案因預算而暫停"
+    },
+    "swipeToArchive": {
+      "archive": "封存"
+    },
+    "cloudAccessGate": {
+      "loading": "載入中...",
+      "failedToLoad": "載入應用程式狀態失敗",
+      "instanceSetupRequired": "需完成實例設定",
+      "instanceSetupWithActiveInvite": "尚未建立實例管理員。系統已有一份啟用中的初始化邀請，請查看 Paperclip 啟動日誌取得首位管理員邀請網址，或執行下列指令重新產生：",
+      "instanceSetupWithoutInvite": "尚未建立實例管理員。請在 Paperclip 環境中執行下列指令以產生首位管理員邀請網址：",
+      "noCompanyAccess": "無公司存取權限",
+      "noCompanyAccessDescription": "此帳戶已登入，但在此 Paperclip 實例上沒有有效的公司成員身分或實例管理員權限。",
+      "noCompanyAccessHint": "請使用公司邀請，或改以已加入此組織的帳戶登入。"
+    }
+  }
+}

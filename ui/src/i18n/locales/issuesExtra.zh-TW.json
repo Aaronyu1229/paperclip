@@ -1,0 +1,554 @@
+{
+  "issuesExtra": {
+    "myIssues": {
+      "breadcrumb": "我的工單",
+      "selectCompany": "請先選擇公司以檢視您的工單。",
+      "noIssues": "目前沒有指派給您的工單。"
+    },
+    "approvals": {
+      "breadcrumb": "審核",
+      "selectCompany": "請先選擇公司。",
+      "tabs": {
+        "pending": "待處理",
+        "all": "全部"
+      },
+      "empty": {
+        "pending": "沒有待處理的審核。",
+        "all": "尚無審核紀錄。"
+      },
+      "errors": {
+        "approveFailed": "核准失敗",
+        "rejectFailed": "拒絕失敗"
+      },
+      "card": {
+        "requestedBy": "申請者",
+        "createdAt": "審核請求建立於 {{relative}}",
+        "decisionNote": "決策備註。",
+        "approve": "核准",
+        "reject": "拒絕",
+        "approving": "核准中...",
+        "rejecting": "拒絕中...",
+        "viewDetails": "檢視詳情"
+      },
+      "detail": {
+        "fallbackBreadcrumb": "審核",
+        "notFound": "找不到此審核。",
+        "approvedBanner": {
+          "title": "審核已確認",
+          "body": "已通知申請的代理人檢視此審核與相關工單。"
+        },
+        "requestedBy": "申請者",
+        "seeFullRequest": "檢視完整請求內容",
+        "decisionNoteLabel": "決策備註:",
+        "linkedIssuesHeading": "相關工單",
+        "linkedIssuesHelp": "相關工單會保持開啟,直到申請的代理人後續追蹤並關閉。",
+        "actions": {
+          "approve": "核准",
+          "reject": "拒絕",
+          "requestRevision": "要求修改",
+          "markResubmitted": "標記為已重新送出",
+          "deleteDisapprovedAgent": "刪除被拒絕的代理人",
+          "confirmDeleteAgent": "刪除這個被拒絕的代理人?此操作無法復原。"
+        },
+        "budgetHint": "請從以下頁面的預算控制解決此預算暫停:",
+        "comments": {
+          "heading": "留言 ({{count}})",
+          "boardLabel": "Board",
+          "placeholder": "新增留言...",
+          "post": "送出留言",
+          "posting": "送出中…"
+        },
+        "resolvedCta": {
+          "reviewLinkedIssue": "檢視相關工單",
+          "reviewLinkedIssues": "檢視相關工單",
+          "openHiredAgent": "開啟錄用的代理人",
+          "backToApprovals": "返回審核列表"
+        },
+        "errors": {
+          "approveFailed": "核准失敗",
+          "rejectFailed": "拒絕失敗",
+          "revisionFailed": "要求修改失敗",
+          "resubmitFailed": "重新送出失敗",
+          "commentFailed": "留言失敗",
+          "deleteFailed": "刪除失敗"
+        }
+      },
+      "payload": {
+        "labels": {
+          "name": "名稱",
+          "role": "角色",
+          "title": "職稱",
+          "icon": "圖示",
+          "capabilities": "能力",
+          "adapter": "介接器",
+          "skills": "技能",
+          "scope": "範圍",
+          "window": "時間區間",
+          "metric": "指標",
+          "limitObserved": "上限 {{limit}} · 觀察值 {{observed}}",
+          "summary": "摘要",
+          "recommendedAction": "建議行動",
+          "onApproval": "核准後",
+          "risks": "風險",
+          "proposedComment": "建議留言"
+        },
+        "typeLabels": {
+          "hireAgent": "錄用代理人",
+          "ceoStrategy": "CEO 策略",
+          "budgetOverride": "預算覆蓋",
+          "boardApproval": "Board 審核"
+        }
+      }
+    },
+    "chatUxLab": {
+      "eyebrow": "Chat UX 實驗室",
+      "heading": "工單聊天檢閱介面",
+      "intro": "本頁使用 fixture 訊息實際操作 assistant-ui 工單聊天。可用來檢視間距、時序、執行狀態、工具呈現、活動列、佇列與輸入欄行為,不需要實際進行中的工單。",
+      "highlights": {
+        "running": "進行中的助理回覆,包含串流文字、推理過程、工具卡片與背景狀態",
+        "historical": "歷史工單事件與相關執行紀錄,內嵌於聊天時間軸",
+        "queued": "佇列中的使用者訊息、已完成的助理留言與回饋控制",
+        "submitting": "送出中(待處理)的訊息泡泡,顯示「Sending...」標籤並降低透明度",
+        "empty": "空白與已停用輸入欄狀態,不需依賴即時後端資料"
+      },
+      "coveredStates": "涵蓋狀態",
+      "showComposer": "在主預覽顯示輸入欄",
+      "hideComposer": "在主預覽隱藏輸入欄",
+      "jumpToLive": "跳至即時執行預覽",
+      "sections": {
+        "rotating": {
+          "eyebrow": "動畫示範",
+          "title": "輪替推理文字",
+          "description": "獨立的計時器,以固定間隔輪替顯示範例推理行。離開的行向上滑出並淡出,新進的行從下方滑入。可在不需要實際串流的情況下,調整時序與緩動效果。",
+          "default": "預設間隔 (2.2 秒)",
+          "fast": "快速間隔 (1 秒) — 壓力測試"
+        },
+        "tokens": {
+          "eyebrow": "狀態標記",
+          "title": "Working / Worked 標題動詞",
+          "description": "「Working」標記使用閃光文字漸層掃光效果,代表執行中。執行完成後變為靜態的「Worked」標記。",
+          "active": "執行中 — 閃光",
+          "completed": "已完成 — 靜態",
+          "working": "執行中",
+          "worked": "已完成",
+          "for12s": "歷時 12 秒",
+          "for1m24s": "歷時 1 分 24 秒"
+        },
+        "live": {
+          "eyebrow": "主預覽",
+          "title": "即時執行 thread",
+          "description": "顯示完全活躍狀態:時間軸事件、歷史執行標記、進行中的助理回覆(含推理與工具),以及使用者佇列的後續追問。"
+        },
+        "submitting": {
+          "eyebrow": "送出中狀態",
+          "title": "待處理訊息泡泡",
+          "description": "使用者送出訊息時,泡泡會短暫顯示「Sending...」標籤並降低透明度,直到伺服器確認收到。此預覽呈現該過渡狀態。"
+        },
+        "review": {
+          "eyebrow": "完成後檢閱",
+          "title": "持久留言與回饋",
+          "description": "顯示執行完成後狀態:助理留言回饋控制、歷史執行情境,以及無進行中串流的時間軸重新指派。"
+        },
+        "empty": {
+          "eyebrow": "空白 thread",
+          "title": "空白狀態與停用的輸入欄",
+          "description": "即使尚無 thread 內容,也保持訊息區域可見;當回覆被封鎖時,以明確警告取代輸入欄。",
+          "disabledReason": "此工作區已關閉,新的聊天回覆會停用直到工單重新開啟。"
+        },
+        "checklist": {
+          "title": "本頁應評估的項目",
+          "description": "本路由應為調整前後檢視聊天系統的最快路徑。",
+          "eyebrow": "檢閱清單",
+          "messageHierarchyTitle": "訊息層級",
+          "messageHierarchyBody": "確認使用者、助理與系統列在掃視時有差異,但又不像是不同產品。",
+          "streamPolishTitle": "串流細緻度",
+          "streamPolishBody": "觀察即時預覽的推理密度、工具展開行為,以及佇列追問的可讀性。"
+        }
+      }
+    },
+    "components": {
+      "kanban": {
+        "statuses": {
+          "backlog": "待辦池",
+          "todo": "待辦",
+          "in_progress": "進行中",
+          "in_review": "審查中",
+          "blocked": "已封鎖",
+          "done": "完成",
+          "cancelled": "已取消"
+        }
+      },
+      "blockedNotice": {
+        "blockedSingle": "此工單因相關工單封鎖,直到該工單完成才會繼續。留言仍可喚醒受指派人提問或分流。",
+        "blockedMulti": "此工單因相關工單封鎖,直到那些工單完成才會繼續。留言仍可喚醒受指派人提問或分流。",
+        "stalledSingle": "此工單因相關工單封鎖,但連鎖卡在審查中沒有明確的下一步。請解決下方卡住的審查或將其移除為封鎖。",
+        "stalledMulti": "此工單因相關工單封鎖,但連鎖卡在審查中沒有明確的下一步。請解決下方卡住的審查或將其移除為封鎖。",
+        "blockedNoBlockers": "此工單已封鎖,直到移回待辦才會繼續。留言仍可喚醒受指派人提問或分流。",
+        "stalledLabel": "審查中卡住",
+        "ultimatelyWaitingOn": "最終等待"
+      },
+      "continuationHandoff": {
+        "fallbackTitle": "延續交接",
+        "badge": "交接",
+        "updated": "更新於 {{relative}}",
+        "revisionSuffix": " - 修訂版本 {{number}}",
+        "copy": "複製",
+        "copied": "已複製",
+        "expandAria": "展開延續交接",
+        "collapseAria": "收合延續交接"
+      },
+      "row": {
+        "markAsRead": "標記為已讀",
+        "dismissFromInbox": "從收件匣移除"
+      },
+      "columns": {
+        "labels": {
+          "status": "狀態",
+          "id": "ID",
+          "assignee": "受指派人",
+          "project": "專案",
+          "workspace": "工作區",
+          "parent": "上層工單",
+          "labels": "標籤",
+          "updated": "最後更新"
+        },
+        "descriptions": {
+          "status": "工單狀態圖示,位於左側邊緣。",
+          "id": "工單代號,例如 PAP-1009。",
+          "assignee": "受指派的代理人或 board 使用者。",
+          "project": "顯示專案顏色的相關專案標籤。",
+          "workspace": "工單使用的執行或專案工作區。",
+          "parent": "上層工單代號與標題。",
+          "labels": "工單標籤與分類。",
+          "updated": "最近一次可見活動時間。"
+        },
+        "picker": {
+          "title": "欄位",
+          "headingEyebrow": "桌面工單列",
+          "resetDefaults": "重置預設",
+          "resetDefaultsHint": "狀態、ID、更新時間"
+        },
+        "live": "即時",
+        "unassigned": "未指派",
+        "noProject": "無專案",
+        "subIssue": "子工單",
+        "filterByWorkspace": "依工作區篩選",
+        "updated": "更新於 {{relative}}"
+      },
+      "filters": {
+        "label": "篩選",
+        "labelWithCount": "已套用篩選: {{count}}",
+        "headerTitle": "篩選",
+        "clear": "清除",
+        "quickFilters": "快速篩選",
+        "status": "狀態",
+        "priority": "優先級",
+        "assignee": "受指派人",
+        "noAssignee": "未指派",
+        "me": "我",
+        "creator": "建立者",
+        "creatorPlaceholder": "搜尋建立者...",
+        "noCreatorsMatch": "找不到符合的建立者。",
+        "removeCreator": "移除建立者 {{label}}",
+        "project": "專案",
+        "labels": "標籤",
+        "workspace": "工作區",
+        "visibility": "可見性",
+        "liveRunsOnly": "僅顯示即時執行",
+        "hideRoutineRuns": "隱藏例行執行"
+      },
+      "relatedWork": {
+        "referencesTitle": "引用",
+        "referencesDescription": "此工單目前在標題、描述、留言或文件中引用的其他任務。",
+        "referencesEmpty": "此工單尚未引用其他任務。",
+        "referencedByTitle": "被引用於",
+        "referencedByDescription": "目前引用此工單的其他任務。",
+        "referencedByEmpty": "尚無其他任務引用此工單。"
+      },
+      "referenceActivity": {
+        "added": "新增的引用",
+        "removed": "移除的引用"
+      },
+      "referencePill": {
+        "issueLabel": "工單: {{title}}",
+        "issueWithIdLabel": "工單 {{label}}: {{title}}"
+      },
+      "linkQuicklook": {
+        "previewUnavailable": "無法載入工單預覽。"
+      },
+      "runLedger": {
+        "ariaLabel": "工單執行紀錄",
+        "title": "執行紀錄",
+        "waitingFirstRun": "等待第一筆執行紀錄。",
+        "noRunsLinked": "尚未連結任何執行紀錄。",
+        "latestRun": "最新執行",
+        "childWork": "子工作",
+        "childActiveSummary": "{{active}} 進行中、{{done}} 完成、{{cancelled}} 已取消",
+        "childAllTerminal": "全部 {{total}} 已完結 ({{done}} 完成、{{cancelled}} 已取消)",
+        "olderRunsHidden": "另有 {{count}} 筆較舊執行未顯示",
+        "moreItems": "+{{count}} 更多",
+        "noPersistedRuns": "未保存 liveness 中介資料的歷史執行,連結到此工單後將顯示於此。",
+        "watchdogStaleTitle": "停滯執行 watchdog 警示",
+        "watchdogSilenceTitle": "輸出寂靜 watchdog 警告",
+        "silentForBody": "最新進行中執行已寂靜 {{age}}。",
+        "silenceFallbackAge": "一段較長時間",
+        "reviewRecoveryPrefix": "請檢視",
+        "reviewRecoverySuffix": "了解恢復情境。",
+        "continueMonitoring": "繼續監控",
+        "snooze1h": "暫停 1 小時",
+        "markFalsePositive": "標記為誤報",
+        "live": "即時",
+        "exhausted": "已耗盡",
+        "elapsed": "歷時",
+        "lastUsefulAction": "最後有效行動",
+        "stop": "停止",
+        "unknown": "未知",
+        "nextAction": "下一步行動: ",
+        "retryOf": "重試自",
+        "errors": {
+          "watchdogForbidden": "只有 board 或指派的恢復負責人可記錄 watchdog 決策",
+          "watchdogGeneric": "Paperclip 無法記錄 watchdog 決策。",
+          "watchdogToastTitle": "Watchdog 決策未記錄"
+        },
+        "summary": {
+          "runningNow": "{{name}} 正在執行",
+          "queuedFor": "已為 {{name}} 排入佇列",
+          "retryScheduled": "已為 {{name}} 排定自動重試",
+          "byAgent": "{{status}} 由 {{name}}"
+        },
+        "stopReasons": {
+          "timeout": "逾時",
+          "timeoutWith": "逾時 ({{detail}})",
+          "budgetPaused": "預算暫停",
+          "cancelled": "已取消",
+          "paused": "已暫停",
+          "processLost": "程序遺失",
+          "adapterFailed": "介接器失敗",
+          "completed": "已完成",
+          "completedWith": "已完成 ({{detail}})",
+          "timeoutSec": "{{seconds}} 秒逾時"
+        },
+        "stopStatus": {
+          "retryPending": "重試待執行",
+          "waitingToStart": "等待開始",
+          "stillRunning": "仍在執行",
+          "unavailable": "無法取得",
+          "noStopReason": "無停止原因"
+        },
+        "lastAction": {
+          "waitingForAttempt": "等待下次嘗試",
+          "noActionRecorded": "尚未記錄行動",
+          "noConcreteAction": "無具體行動",
+          "noUsefulOutput": "無有效輸出",
+          "unavailable": "無法取得",
+          "noneRecorded": "未記錄"
+        },
+        "continuation": "延續嘗試 {{number}}",
+        "liveness": {
+          "completed": { "label": "已完成", "description": "工單已達終止狀態。" },
+          "advanced": { "label": "已推進", "description": "執行產出具體進展證據。" },
+          "plan_only": { "label": "僅計畫", "description": "執行描述未來工作但無具體行動證據。" },
+          "empty_response": { "label": "空白回應", "description": "執行結束但無有效輸出。" },
+          "blocked": { "label": "已封鎖", "description": "執行或工單宣告封鎖。" },
+          "failed": { "label": "失敗", "description": "執行未成功結束。" },
+          "needs_followup": { "label": "需要追蹤", "description": "執行產出有效輸出但未證明具體進展。" },
+          "checksAfterFinish": { "label": "結束後檢查", "description": "Liveness 在執行結束後評估。" },
+          "retryPending": { "label": "重試待執行", "description": "Paperclip 已排入自動重試但尚未開始。" },
+          "missing": { "label": "無 liveness 資料", "description": "此執行未保存 liveness 分類。" }
+        },
+        "outputSilence": {
+          "suspicious": "寂靜監看",
+          "critical": "停滯執行",
+          "snoozed": "寂靜暫停"
+        }
+      },
+      "workspaceCard": {
+        "options": {
+          "default": "專案預設",
+          "isolated": "新建隔離工作區",
+          "reuse": "重用既有工作區",
+          "existingIsolated": "既有隔離工作區"
+        },
+        "modes": {
+          "isolated_workspace": "隔離工作區",
+          "operator_branch": "Operator 分支",
+          "cloud_sandbox": "雲端 sandbox",
+          "adapter_managed": "Adapter 管理",
+          "default": "工作區"
+        },
+        "configured": {
+          "isolated": "新建隔離工作區",
+          "existingIsolated": "既有隔離工作區",
+          "reuse": "重用既有工作區",
+          "default": "專案預設"
+        },
+        "edit": "編輯",
+        "save": "儲存",
+        "cancel": "取消",
+        "repo": "Repo:",
+        "environment": "環境: ",
+        "reusedSuffix": " · 重用工作區",
+        "projectDefaultSuffix": " · 專案預設",
+        "willCreateIsolated": "此工單執行時將建立全新的隔離工作區。",
+        "willReuse": "此工單執行時將重用既有工作區。",
+        "willUseDefault": "此工單執行時將使用專案預設工作區設定。",
+        "reusing": "重用中: ",
+        "viewDetails": "檢視工作區詳情 →",
+        "chooseWorkspace": "選擇既有工作區",
+        "noEnvironmentReuse": "重用工作區無環境設定",
+        "selectExistingFirst": "請先選擇既有工作區以檢視其環境",
+        "projectDefaultEnvironment": "專案預設環境",
+        "noEnvironment": "無環境",
+        "envLockedHint": "重用既有工作區時環境選擇已鎖定。下次執行將使用該工作區持久化的環境設定。",
+        "envChooseFirstHint": "請先選擇既有工作區。其持久化的環境設定將決定下次執行。",
+        "current": "目前: ",
+        "copy": "複製",
+        "copied": "已複製!",
+        "statusBadge": {
+          "active": "進行中",
+          "idle": "閒置",
+          "in_review": "審查中",
+          "archived": "已封存"
+        }
+      },
+      "properties": {
+        "labels": {
+          "status": "狀態",
+          "priority": "優先級",
+          "labels": "標籤",
+          "assignee": "受指派人",
+          "project": "專案",
+          "parent": "上層工單",
+          "blockedBy": "被封鎖於",
+          "blocking": "封鎖中",
+          "subIssues": "子工單",
+          "relatedTasks": "相關任務",
+          "reviewers": "審查者",
+          "approvers": "核准者",
+          "execution": "執行",
+          "depth": "深度",
+          "service": "服務",
+          "workspace": "工作區",
+          "tasks": "任務",
+          "branch": "分支",
+          "folder": "資料夾",
+          "createdBy": "建立者",
+          "started": "開始時間",
+          "completed": "完成時間",
+          "created": "建立時間",
+          "updated": "更新時間"
+        },
+        "none": "無",
+        "noLabels": "無標籤",
+        "addLabel": "新增標籤",
+        "searchLabels": "搜尋標籤...",
+        "newLabel": "新標籤",
+        "creatingLabel": "建立中…",
+        "createLabel": "建立標籤",
+        "unassigned": "未指派",
+        "noAssignee": "無受指派人",
+        "assignToMe": "指派給我",
+        "assignToRequester": "指派給申請人",
+        "assignToUser": "指派給 {{name}}",
+        "requester": "申請人",
+        "userFallback": "使用者",
+        "searchAssignees": "搜尋受指派人...",
+        "noProject": "無專案",
+        "searchProjects": "搜尋專案...",
+        "noParent": "無上層",
+        "searchIssues": "搜尋工單...",
+        "noBlockers": "無封鎖",
+        "addBlocker": "新增封鎖",
+        "addSubIssue": "新增子工單",
+        "viewWorkspace": "檢視工作區",
+        "viewWorkspaceTasks": "檢視工作區任務",
+        "clickToCopy": "點擊複製",
+        "copied": "已複製!",
+        "noReviewers": "無審查者",
+        "noApprovers": "無核准者",
+        "searchReviewers": "搜尋審查者...",
+        "searchApprovers": "搜尋核准者...",
+        "runReview": "立即執行審查",
+        "runApproval": "立即執行核准",
+        "reviewLabel": "審查",
+        "approvalLabel": "核准",
+        "stagePending": "{{stage}} 待處理{{participant}}",
+        "stagePendingWith": ",指派給 {{name}}",
+        "stageChangesRequested": "{{stage}} 要求修改{{participant}}",
+        "stageChangesBy": ",由 {{name}}"
+      },
+      "comment": {
+        "queued": "佇列中",
+        "followUp": "追蹤",
+        "queueing": "排入佇列中...",
+        "sending": "送出中...",
+        "you": "您",
+        "copy": "複製",
+        "copied": "已複製",
+        "copyFailed": "複製失敗",
+        "copyAria": "以 markdown 格式複製留言",
+        "noTimeline": "尚無時間軸項目。",
+        "timelineHeading": "時間軸 ({{count}})",
+        "queuedHeading": "佇列中的留言 ({{count}})",
+        "interrupt": "中斷",
+        "interrupting": "中斷中...",
+        "leavePlaceholder": "留下留言...",
+        "comment": "留言",
+        "posting": "送出中...",
+        "attachImage": "附加圖片",
+        "assigneePlaceholder": "受指派人",
+        "noAssigneeOption": "無受指派人",
+        "searchAssignees": "搜尋受指派人...",
+        "noAssigneesFound": "找不到受指派人。",
+        "actorBoard": "Board",
+        "actorSystem": "系統",
+        "actorUnassigned": "未指派",
+        "actorNone": "無",
+        "actionUpdate": "更新此任務",
+        "actionFollowUp": "要求追蹤",
+        "fieldStatus": "狀態",
+        "fieldAssignee": "受指派人",
+        "runLabel": "執行",
+        "envLabel": "環境",
+        "providerLabel": "供應商",
+        "leaseLabel": "租用",
+        "failurePrefix": "失敗: ",
+        "runShortLabel": "執行 {{id}}"
+      },
+      "newIssue": {
+        "title": "新增工單",
+        "create": "建立工單",
+        "creating": "建立中...",
+        "cancel": "取消",
+        "titlePlaceholder": "工單標題",
+        "descriptionPlaceholder": "新增描述...",
+        "submit": "建立"
+      },
+      "documents": {
+        "heading": "文件",
+        "loading": "載入文件中..."
+      },
+      "threadInteraction": {
+        "stopRun": "停止執行",
+        "stopping": "停止中…",
+        "moreActions": "更多操作",
+        "copyMessage": "複製訊息",
+        "copy": "複製",
+        "agent": "代理人",
+        "user": "您",
+        "system": "系統",
+        "helpful": "有用",
+        "needsWork": "需要改進",
+        "addNote": "新增簡短備註",
+        "save": "儲存備註",
+        "saving": "儲存中...",
+        "dontAllow": "不允許",
+        "alwaysAllow": "永遠允許",
+        "expand": "展開",
+        "collapse": "收合",
+        "expiredConfirmation": "已過期確認",
+        "hideConfirmation": "隱藏確認"
+      }
+    }
+  }
+}

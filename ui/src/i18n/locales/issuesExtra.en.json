@@ -1,0 +1,554 @@
+{
+  "issuesExtra": {
+    "myIssues": {
+      "breadcrumb": "My Issues",
+      "selectCompany": "Select a company to view your issues.",
+      "noIssues": "No issues assigned to you."
+    },
+    "approvals": {
+      "breadcrumb": "Approvals",
+      "selectCompany": "Select a company first.",
+      "tabs": {
+        "pending": "Pending",
+        "all": "All"
+      },
+      "empty": {
+        "pending": "No pending approvals.",
+        "all": "No approvals yet."
+      },
+      "errors": {
+        "approveFailed": "Failed to approve",
+        "rejectFailed": "Failed to reject"
+      },
+      "card": {
+        "requestedBy": "Requested by",
+        "createdAt": "Approval request created {{relative}}",
+        "decisionNote": "Decision note.",
+        "approve": "Approve",
+        "reject": "Reject",
+        "approving": "Approving...",
+        "rejecting": "Rejecting...",
+        "viewDetails": "View details"
+      },
+      "detail": {
+        "fallbackBreadcrumb": "Approval",
+        "notFound": "Approval not found.",
+        "approvedBanner": {
+          "title": "Approval confirmed",
+          "body": "Requesting agent was notified to review this approval and linked issues."
+        },
+        "requestedBy": "Requested by",
+        "seeFullRequest": "See full request",
+        "decisionNoteLabel": "Decision note:",
+        "linkedIssuesHeading": "Linked Issues",
+        "linkedIssuesHelp": "Linked issues remain open until the requesting agent follows up and closes them.",
+        "actions": {
+          "approve": "Approve",
+          "reject": "Reject",
+          "requestRevision": "Request revision",
+          "markResubmitted": "Mark resubmitted",
+          "deleteDisapprovedAgent": "Delete disapproved agent",
+          "confirmDeleteAgent": "Delete this disapproved agent? This cannot be undone."
+        },
+        "budgetHint": "Resolve this budget stop from the budget controls on",
+        "comments": {
+          "heading": "Comments ({{count}})",
+          "boardLabel": "Board",
+          "placeholder": "Add a comment...",
+          "post": "Post comment",
+          "posting": "Posting…"
+        },
+        "resolvedCta": {
+          "reviewLinkedIssue": "Review linked issue",
+          "reviewLinkedIssues": "Review linked issues",
+          "openHiredAgent": "Open hired agent",
+          "backToApprovals": "Back to approvals"
+        },
+        "errors": {
+          "approveFailed": "Approve failed",
+          "rejectFailed": "Reject failed",
+          "revisionFailed": "Revision request failed",
+          "resubmitFailed": "Resubmit failed",
+          "commentFailed": "Comment failed",
+          "deleteFailed": "Delete failed"
+        }
+      },
+      "payload": {
+        "labels": {
+          "name": "Name",
+          "role": "Role",
+          "title": "Title",
+          "icon": "Icon",
+          "capabilities": "Capabilities",
+          "adapter": "Adapter",
+          "skills": "Skills",
+          "scope": "Scope",
+          "window": "Window",
+          "metric": "Metric",
+          "limitObserved": "Limit {{limit}} · Observed {{observed}}",
+          "summary": "Summary",
+          "recommendedAction": "Recommended action",
+          "onApproval": "On approval",
+          "risks": "Risks",
+          "proposedComment": "Proposed comment"
+        },
+        "typeLabels": {
+          "hireAgent": "Hire Agent",
+          "ceoStrategy": "CEO Strategy",
+          "budgetOverride": "Budget Override",
+          "boardApproval": "Board Approval"
+        }
+      }
+    },
+    "chatUxLab": {
+      "eyebrow": "Chat UX Lab",
+      "heading": "Issue chat review surface",
+      "intro": "This page exercises the real assistant-ui issue chat with fixture-backed messages. Use it to review spacing, chronology, running states, tool rendering, activity rows, queueing, and composer behavior without needing a live issue in progress.",
+      "highlights": {
+        "running": "Running assistant replies with streamed text, reasoning, tool cards, and background status notes",
+        "historical": "Historical issue events and linked runs rendered inline with the chat timeline",
+        "queued": "Queued user messages, settled assistant comments, and feedback controls",
+        "submitting": "Submitting (pending) message bubble with Sending... label and reduced opacity",
+        "empty": "Empty and disabled-composer states without relying on live backend data"
+      },
+      "coveredStates": "Covered states",
+      "showComposer": "Show composer in primary preview",
+      "hideComposer": "Hide composer in primary preview",
+      "jumpToLive": "Jump to live execution preview",
+      "sections": {
+        "rotating": {
+          "eyebrow": "Animation demo",
+          "title": "Rotating reasoning text",
+          "description": "Isolated ticker that cycles sample reasoning lines on a timer. The outgoing line slides up and fades out while the incoming line slides up from below. Runs in a loop so you can tune timing and easing without needing a live stream.",
+          "default": "Default interval (2.2s)",
+          "fast": "Fast interval (1s) — stress test"
+        },
+        "tokens": {
+          "eyebrow": "Status tokens",
+          "title": "Working / Worked header verb",
+          "description": "The \"Working\" token uses the shimmer-text gradient sweep to signal an active run. Once the run completes it becomes the static \"Worked\" token.",
+          "active": "Active run — shimmer",
+          "completed": "Completed run — static",
+          "working": "Working",
+          "worked": "Worked",
+          "for12s": "for 12s",
+          "for1m24s": "for 1 min 24s"
+        },
+        "live": {
+          "eyebrow": "Primary preview",
+          "title": "Live execution thread",
+          "description": "Shows the fully active state: timeline events, historical run marker, a running assistant reply with reasoning and tools, and a queued follow-up from the user."
+        },
+        "submitting": {
+          "eyebrow": "Submitting state",
+          "title": "Pending message bubble",
+          "description": "When a user sends a message, the bubble briefly shows a \"Sending...\" label at reduced opacity until the server confirms receipt. This preview renders that transient state."
+        },
+        "review": {
+          "eyebrow": "Settled review",
+          "title": "Durable comments and feedback",
+          "description": "Shows the post-run state: assistant comment feedback controls, historical run context, and timeline reassignment without any active stream."
+        },
+        "empty": {
+          "eyebrow": "Empty thread",
+          "title": "Empty state and disabled composer",
+          "description": "Keeps the message area visible even when there is no thread yet, and replaces the composer with an explicit warning when replies are blocked.",
+          "disabledReason": "This workspace is closed, so new chat replies are disabled until the issue is reopened."
+        },
+        "checklist": {
+          "title": "What to evaluate on this page",
+          "description": "This route should be the fastest way to inspect the chat system before or after tweaks.",
+          "eyebrow": "Review checklist",
+          "messageHierarchyTitle": "Message hierarchy",
+          "messageHierarchyBody": "Check that user, assistant, and system rows scan differently without feeling like separate products.",
+          "streamPolishTitle": "Stream polish",
+          "streamPolishBody": "Watch the live preview for reasoning density, tool expansion behavior, and queued follow-up readability."
+        }
+      }
+    },
+    "components": {
+      "kanban": {
+        "statuses": {
+          "backlog": "Backlog",
+          "todo": "Todo",
+          "in_progress": "In Progress",
+          "in_review": "In Review",
+          "blocked": "Blocked",
+          "done": "Done",
+          "cancelled": "Cancelled"
+        }
+      },
+      "blockedNotice": {
+        "blockedSingle": "Work on this issue is blocked by the linked issue until it is complete. Comments still wake the assignee for questions or triage.",
+        "blockedMulti": "Work on this issue is blocked by the linked issues until they are complete. Comments still wake the assignee for questions or triage.",
+        "stalledSingle": "Work on this issue is blocked by the linked issue, but the chain is stalled in review without a clear next step. Resolve the stalled review below or remove it as a blocker.",
+        "stalledMulti": "Work on this issue is blocked by the linked issues, but the chain is stalled in review without a clear next step. Resolve the stalled reviews below or remove them as blockers.",
+        "blockedNoBlockers": "Work on this issue is blocked until it is moved back to todo. Comments still wake the assignee for questions or triage.",
+        "stalledLabel": "Stalled in review",
+        "ultimatelyWaitingOn": "Ultimately waiting on"
+      },
+      "continuationHandoff": {
+        "fallbackTitle": "Continuation handoff",
+        "badge": "handoff",
+        "updated": "Updated {{relative}}",
+        "revisionSuffix": " - revision {{number}}",
+        "copy": "Copy",
+        "copied": "Copied",
+        "expandAria": "Expand continuation handoff",
+        "collapseAria": "Collapse continuation handoff"
+      },
+      "row": {
+        "markAsRead": "Mark as read",
+        "dismissFromInbox": "Dismiss from inbox"
+      },
+      "columns": {
+        "labels": {
+          "status": "Status",
+          "id": "ID",
+          "assignee": "Assignee",
+          "project": "Project",
+          "workspace": "Workspace",
+          "parent": "Parent issue",
+          "labels": "Tags",
+          "updated": "Last updated"
+        },
+        "descriptions": {
+          "status": "Issue state chip on the left edge.",
+          "id": "Ticket identifier like PAP-1009.",
+          "assignee": "Assigned agent or board user.",
+          "project": "Linked project pill with its color.",
+          "workspace": "Execution or project workspace used for the issue.",
+          "parent": "Parent issue identifier and title.",
+          "labels": "Issue labels and tags.",
+          "updated": "Latest visible activity time."
+        },
+        "picker": {
+          "title": "Columns",
+          "headingEyebrow": "Desktop issue rows",
+          "resetDefaults": "Reset defaults",
+          "resetDefaultsHint": "status, id, updated"
+        },
+        "live": "Live",
+        "unassigned": "Unassigned",
+        "noProject": "No project",
+        "subIssue": "Sub-issue",
+        "filterByWorkspace": "Filter by workspace",
+        "updated": "Updated {{relative}}"
+      },
+      "filters": {
+        "label": "Filter",
+        "labelWithCount": "Filters: {{count}}",
+        "headerTitle": "Filters",
+        "clear": "Clear",
+        "quickFilters": "Quick filters",
+        "status": "Status",
+        "priority": "Priority",
+        "assignee": "Assignee",
+        "noAssignee": "No assignee",
+        "me": "Me",
+        "creator": "Creator",
+        "creatorPlaceholder": "Search creators...",
+        "noCreatorsMatch": "No creators match.",
+        "removeCreator": "Remove creator {{label}}",
+        "project": "Project",
+        "labels": "Labels",
+        "workspace": "Workspace",
+        "visibility": "Visibility",
+        "liveRunsOnly": "Live runs only",
+        "hideRoutineRuns": "Hide routine runs"
+      },
+      "relatedWork": {
+        "referencesTitle": "References",
+        "referencesDescription": "Other tasks this issue currently points at in its title, description, comments, or documents.",
+        "referencesEmpty": "This issue does not reference any other tasks yet.",
+        "referencedByTitle": "Referenced by",
+        "referencedByDescription": "Other tasks that currently point at this issue.",
+        "referencedByEmpty": "No other tasks reference this issue yet."
+      },
+      "referenceActivity": {
+        "added": "Added references",
+        "removed": "Removed references"
+      },
+      "referencePill": {
+        "issueLabel": "Issue: {{title}}",
+        "issueWithIdLabel": "Issue {{label}}: {{title}}"
+      },
+      "linkQuicklook": {
+        "previewUnavailable": "Unable to load issue preview."
+      },
+      "runLedger": {
+        "ariaLabel": "Issue run ledger",
+        "title": "Run ledger",
+        "waitingFirstRun": "Waiting for the first run record.",
+        "noRunsLinked": "No runs linked yet.",
+        "latestRun": "Latest run",
+        "childWork": "Child work",
+        "childActiveSummary": "{{active}} active, {{done}} done, {{cancelled}} cancelled",
+        "childAllTerminal": "all {{total}} terminal ({{done}} done, {{cancelled}} cancelled)",
+        "olderRunsHidden": "{{count}} older runs not shown",
+        "moreItems": "+{{count}} more",
+        "noPersistedRuns": "Historical runs without liveness metadata will appear here once linked to this issue.",
+        "watchdogStaleTitle": "Stale-run watchdog alert",
+        "watchdogSilenceTitle": "Output silence watchdog warning",
+        "silentForBody": "Latest active run has been silent for {{age}}.",
+        "silenceFallbackAge": "an extended period",
+        "reviewRecoveryPrefix": "Review",
+        "reviewRecoverySuffix": "for recovery context.",
+        "continueMonitoring": "Continue monitoring",
+        "snooze1h": "Snooze 1h",
+        "markFalsePositive": "Mark false positive",
+        "live": "live",
+        "exhausted": "Exhausted",
+        "elapsed": "Elapsed",
+        "lastUsefulAction": "Last useful action",
+        "stop": "Stop",
+        "unknown": "unknown",
+        "nextAction": "Next action: ",
+        "retryOf": "Retry of",
+        "errors": {
+          "watchdogForbidden": "Only the board or the assigned recovery owner can record watchdog decisions",
+          "watchdogGeneric": "Paperclip could not record the watchdog decision.",
+          "watchdogToastTitle": "Watchdog decision not recorded"
+        },
+        "summary": {
+          "runningNow": "Running now by {{name}}",
+          "queuedFor": "Queued for {{name}}",
+          "retryScheduled": "Automatic retry scheduled for {{name}}",
+          "byAgent": "{{status}} by {{name}}"
+        },
+        "stopReasons": {
+          "timeout": "timeout",
+          "timeoutWith": "timeout ({{detail}})",
+          "budgetPaused": "budget paused",
+          "cancelled": "cancelled",
+          "paused": "paused",
+          "processLost": "process lost",
+          "adapterFailed": "adapter failed",
+          "completed": "completed",
+          "completedWith": "completed ({{detail}})",
+          "timeoutSec": "{{seconds}}s timeout"
+        },
+        "stopStatus": {
+          "retryPending": "Retry pending",
+          "waitingToStart": "Waiting to start",
+          "stillRunning": "Still running",
+          "unavailable": "Unavailable",
+          "noStopReason": "No stop reason"
+        },
+        "lastAction": {
+          "waitingForAttempt": "Waiting for next attempt",
+          "noActionRecorded": "No action recorded yet",
+          "noConcreteAction": "No concrete action",
+          "noUsefulOutput": "No useful output",
+          "unavailable": "Unavailable",
+          "noneRecorded": "None recorded"
+        },
+        "continuation": "Continuation attempt {{number}}",
+        "liveness": {
+          "completed": { "label": "Completed", "description": "Issue reached a terminal state." },
+          "advanced": { "label": "Advanced", "description": "Run produced concrete evidence of progress." },
+          "plan_only": { "label": "Plan only", "description": "Run described future work without concrete action evidence." },
+          "empty_response": { "label": "Empty response", "description": "Run finished without useful output." },
+          "blocked": { "label": "Blocked", "description": "Run or issue declared a blocker." },
+          "failed": { "label": "Failed", "description": "Run ended unsuccessfully." },
+          "needs_followup": { "label": "Needs follow-up", "description": "Run produced useful output but did not prove concrete progress." },
+          "checksAfterFinish": { "label": "Checks after finish", "description": "Liveness is evaluated after the run finishes." },
+          "retryPending": { "label": "Retry pending", "description": "Paperclip queued an automatic retry that has not started yet." },
+          "missing": { "label": "No liveness data", "description": "This run has no persisted liveness classification." }
+        },
+        "outputSilence": {
+          "suspicious": "Silence watch",
+          "critical": "Stale run",
+          "snoozed": "Silence snoozed"
+        }
+      },
+      "workspaceCard": {
+        "options": {
+          "default": "Project default",
+          "isolated": "New isolated workspace",
+          "reuse": "Reuse existing workspace",
+          "existingIsolated": "Existing isolated workspace"
+        },
+        "modes": {
+          "isolated_workspace": "Isolated workspace",
+          "operator_branch": "Operator branch",
+          "cloud_sandbox": "Cloud sandbox",
+          "adapter_managed": "Adapter managed",
+          "default": "Workspace"
+        },
+        "configured": {
+          "isolated": "New isolated workspace",
+          "existingIsolated": "Existing isolated workspace",
+          "reuse": "Reuse existing workspace",
+          "default": "Project default"
+        },
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "repo": "Repo:",
+        "environment": "Environment: ",
+        "reusedSuffix": " · reused workspace",
+        "projectDefaultSuffix": " · project default",
+        "willCreateIsolated": "A fresh isolated workspace will be created when this issue runs.",
+        "willReuse": "This issue will reuse an existing workspace when it runs.",
+        "willUseDefault": "This issue will use the project default workspace configuration when it runs.",
+        "reusing": "Reusing: ",
+        "viewDetails": "View workspace details →",
+        "chooseWorkspace": "Choose an existing workspace",
+        "noEnvironmentReuse": "No environment on reused workspace",
+        "selectExistingFirst": "Select an existing workspace to inspect its environment",
+        "projectDefaultEnvironment": "Project default environment",
+        "noEnvironment": "No environment",
+        "envLockedHint": "Environment selection is locked while reusing an existing workspace. The next run will use that workspace's persisted environment config.",
+        "envChooseFirstHint": "Choose an existing workspace first. Its persisted environment config will determine the next run.",
+        "current": "Current: ",
+        "copy": "Copy",
+        "copied": "Copied!",
+        "statusBadge": {
+          "active": "active",
+          "idle": "idle",
+          "in_review": "in review",
+          "archived": "archived"
+        }
+      },
+      "properties": {
+        "labels": {
+          "status": "Status",
+          "priority": "Priority",
+          "labels": "Labels",
+          "assignee": "Assignee",
+          "project": "Project",
+          "parent": "Parent",
+          "blockedBy": "Blocked by",
+          "blocking": "Blocking",
+          "subIssues": "Sub-issues",
+          "relatedTasks": "Related Tasks",
+          "reviewers": "Reviewers",
+          "approvers": "Approvers",
+          "execution": "Execution",
+          "depth": "Depth",
+          "service": "Service",
+          "workspace": "Workspace",
+          "tasks": "Tasks",
+          "branch": "Branch",
+          "folder": "Folder",
+          "createdBy": "Created by",
+          "started": "Started",
+          "completed": "Completed",
+          "created": "Created",
+          "updated": "Updated"
+        },
+        "none": "None",
+        "noLabels": "No labels",
+        "addLabel": "Add label",
+        "searchLabels": "Search labels...",
+        "newLabel": "New label",
+        "creatingLabel": "Creating…",
+        "createLabel": "Create label",
+        "unassigned": "Unassigned",
+        "noAssignee": "No assignee",
+        "assignToMe": "Assign to me",
+        "assignToRequester": "Assign to requester",
+        "assignToUser": "Assign to {{name}}",
+        "requester": "Requester",
+        "userFallback": "User",
+        "searchAssignees": "Search assignees...",
+        "noProject": "No project",
+        "searchProjects": "Search projects...",
+        "noParent": "No parent",
+        "searchIssues": "Search issues...",
+        "noBlockers": "No blockers",
+        "addBlocker": "Add blocker",
+        "addSubIssue": "Add sub-issue",
+        "viewWorkspace": "View workspace",
+        "viewWorkspaceTasks": "View workspace tasks",
+        "clickToCopy": "Click to copy",
+        "copied": "Copied!",
+        "noReviewers": "No reviewers",
+        "noApprovers": "No approvers",
+        "searchReviewers": "Search reviewers...",
+        "searchApprovers": "Search approvers...",
+        "runReview": "Run review now",
+        "runApproval": "Run approval now",
+        "reviewLabel": "Review",
+        "approvalLabel": "Approval",
+        "stagePending": "{{stage}} pending{{participant}}",
+        "stagePendingWith": " with {{name}}",
+        "stageChangesRequested": "{{stage}} requested changes{{participant}}",
+        "stageChangesBy": " by {{name}}"
+      },
+      "comment": {
+        "queued": "Queued",
+        "followUp": "Follow-up",
+        "queueing": "Queueing...",
+        "sending": "Sending...",
+        "you": "You",
+        "copy": "Copy",
+        "copied": "Copied",
+        "copyFailed": "Copy failed",
+        "copyAria": "Copy comment as markdown",
+        "noTimeline": "No timeline entries yet.",
+        "timelineHeading": "Timeline ({{count}})",
+        "queuedHeading": "Queued Comments ({{count}})",
+        "interrupt": "Interrupt",
+        "interrupting": "Interrupting...",
+        "leavePlaceholder": "Leave a comment...",
+        "comment": "Comment",
+        "posting": "Posting...",
+        "attachImage": "Attach image",
+        "assigneePlaceholder": "Assignee",
+        "noAssigneeOption": "No assignee",
+        "searchAssignees": "Search assignees...",
+        "noAssigneesFound": "No assignees found.",
+        "actorBoard": "Board",
+        "actorSystem": "System",
+        "actorUnassigned": "Unassigned",
+        "actorNone": "None",
+        "actionUpdate": "updated this task",
+        "actionFollowUp": "requested follow-up",
+        "fieldStatus": "Status",
+        "fieldAssignee": "Assignee",
+        "runLabel": "run",
+        "envLabel": "Environment",
+        "providerLabel": "Provider",
+        "leaseLabel": "Lease",
+        "failurePrefix": "Failure: ",
+        "runShortLabel": "run {{id}}"
+      },
+      "newIssue": {
+        "title": "New Issue",
+        "create": "Create issue",
+        "creating": "Creating...",
+        "cancel": "Cancel",
+        "titlePlaceholder": "Issue title",
+        "descriptionPlaceholder": "Add a description...",
+        "submit": "Create"
+      },
+      "documents": {
+        "heading": "Documents",
+        "loading": "Loading documents..."
+      },
+      "threadInteraction": {
+        "stopRun": "Stop run",
+        "stopping": "Stopping…",
+        "moreActions": "More actions",
+        "copyMessage": "Copy message",
+        "copy": "Copy",
+        "agent": "Agent",
+        "user": "You",
+        "system": "System",
+        "helpful": "Helpful",
+        "needsWork": "Needs work",
+        "addNote": "Add a short note",
+        "save": "Save note",
+        "saving": "Saving...",
+        "dontAllow": "Don't allow",
+        "alwaysAllow": "Always allow",
+        "expand": "Expand",
+        "collapse": "Collapse",
+        "expiredConfirmation": "Expired confirmation",
+        "hideConfirmation": "Hide confirmation"
+      }
+    }
+  }
+}

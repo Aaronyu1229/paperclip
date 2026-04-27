@@ -6,6 +6,7 @@ import {
   type ReactNode,
 } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -60,11 +61,14 @@ export function FoldCurtain({
   children,
   collapsedHeight: explicitCollapsedHeight,
   activationBuffer = 120,
-  moreLabel = "Show more",
-  lessLabel = "Show less",
+  moreLabel,
+  lessLabel,
   className,
   contentClassName,
 }: FoldCurtainProps) {
+  const { t } = useTranslation();
+  const resolvedMoreLabel = moreLabel ?? t("sharedUi.foldCurtain.showMore");
+  const resolvedLessLabel = lessLabel ?? t("sharedUi.foldCurtain.showLess");
   const collapsedHeight = useResponsiveCollapsedHeight(explicitCollapsedHeight);
   const contentRef = useRef<HTMLDivElement>(null);
   const [naturalHeight, setNaturalHeight] = useState(0);
@@ -131,7 +135,7 @@ export function FoldCurtain({
             }}
             className="h-7 px-2 text-xs text-muted-foreground hover:text-foreground"
           >
-            {expanded ? lessLabel : moreLabel}
+            {expanded ? resolvedLessLabel : resolvedMoreLabel}
             {expanded ? (
               <ChevronUp className="h-3.5 w-3.5" />
             ) : (

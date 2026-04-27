@@ -1,4 +1,5 @@
 import { DollarSign } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 export type BudgetSidebarMarkerLevel = "healthy" | "warning" | "critical";
 
@@ -8,12 +9,6 @@ const levelClasses: Record<BudgetSidebarMarkerLevel, string> = {
   critical: "bg-red-500/90 text-white",
 };
 
-const defaultTitles: Record<BudgetSidebarMarkerLevel, string> = {
-  healthy: "Budget healthy",
-  warning: "Budget warning",
-  critical: "Paused by budget",
-};
-
 export function BudgetSidebarMarker({
   title,
   level = "critical",
@@ -21,6 +16,12 @@ export function BudgetSidebarMarker({
   title?: string;
   level?: BudgetSidebarMarkerLevel;
 }) {
+  const { t } = useTranslation();
+  const defaultTitles: Record<BudgetSidebarMarkerLevel, string> = {
+    healthy: t("workTracking.components.budgetSidebarMarker.healthy"),
+    warning: t("workTracking.components.budgetSidebarMarker.warning"),
+    critical: t("workTracking.components.budgetSidebarMarker.critical"),
+  };
   const accessibleTitle = title ?? defaultTitles[level];
 
   return (

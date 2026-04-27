@@ -1,0 +1,256 @@
+{
+  "sharedUi": {
+    "breadcrumbBar": {
+      "openSidebar": "Open sidebar"
+    },
+    "commandPalette": {
+      "placeholder": "Search issues, agents, projects...",
+      "noResults": "No results found.",
+      "headings": {
+        "actions": "Actions",
+        "pages": "Pages",
+        "issues": "Issues",
+        "agents": "Agents",
+        "projects": "Projects"
+      },
+      "createNewIssue": "Create new issue",
+      "createNewAgent": "Create new agent",
+      "createNewProject": "Create new project",
+      "pages": {
+        "dashboard": "Dashboard",
+        "inbox": "Inbox",
+        "issues": "Issues",
+        "projects": "Projects",
+        "goals": "Goals",
+        "agents": "Agents",
+        "costs": "Costs",
+        "activity": "Activity"
+      }
+    },
+    "companyRail": {
+      "addCompany": "Add company"
+    },
+    "companySettingsSidebar": {
+      "fallbackCompany": "Company",
+      "title": "Company Settings",
+      "nav": {
+        "general": "General",
+        "access": "Access",
+        "invites": "Invites"
+      }
+    },
+    "companySwitcher": {
+      "selectCompany": "Select company",
+      "companies": "Companies",
+      "noCompanies": "No companies",
+      "companySettings": "Company Settings",
+      "manageCompanies": "Manage Companies"
+    },
+    "copyText": {
+      "copied": "Copied!",
+      "copyFailed": "Copy failed"
+    },
+    "devRestartBanner": {
+      "restartRequired": "Restart Required",
+      "autoRestartOn": "Auto-Restart On",
+      "reasonBackendAndMigrations": "backend files changed and migrations are pending",
+      "reasonPendingMigrations": "pending migrations need a fresh boot",
+      "reasonBackendChanged": "backend files changed since this server booted",
+      "updatedSuffix": " · updated {{relative}}",
+      "changedPrefix": "Changed: {{paths}}",
+      "moreSuffix": " +{{count}} more",
+      "pendingMigrationsPrefix": "Pending migrations: {{paths}}",
+      "waitingForLiveRuns_one": "Waiting for {{count}} live run to finish",
+      "waitingForLiveRuns_other": "Waiting for {{count}} live runs to finish",
+      "autoRestartTrigger": "Auto-restart will trigger when the instance is idle",
+      "restartHint": "Restart <code>pnpm dev:once</code> after the active work is safe to interrupt"
+    },
+    "documentDiffModal": {
+      "title": "Diff",
+      "oldBadge": "Old",
+      "newBadge": "New",
+      "selectRevision": "Select revision",
+      "headerOld": "Old",
+      "headerNew": "New",
+      "headerContent": "Content",
+      "loadingRevisions": "Loading revisions...",
+      "selectTwoRevisions": "Select two revisions to compare.",
+      "sameRevision": "Both sides are the same revision.",
+      "revisionLabel": "rev {{number}} — {{relative}} • {{actor}}",
+      "actorBoard": "board",
+      "actorAgent": "agent",
+      "actorSystem": "system"
+    },
+    "filterBar": {
+      "clearAll": "Clear all"
+    },
+    "foldCurtain": {
+      "showMore": "Show more",
+      "showLess": "Show less"
+    },
+    "imageGalleryModal": {
+      "imageFallback": "Image",
+      "attachmentAlt": "attachment",
+      "download": "Download",
+      "close": "Close",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "inlineEditor": {
+      "clickToEdit": "Click to edit...",
+      "autosaving": "Autosaving...",
+      "saved": "Saved",
+      "couldNotSave": "Could not save",
+      "idle": "Idle"
+    },
+    "instanceSidebar": {
+      "title": "Instance Settings",
+      "nav": {
+        "profile": "Profile",
+        "general": "General",
+        "access": "Access",
+        "heartbeats": "Heartbeats",
+        "experimental": "Experimental",
+        "plugins": "Plugins",
+        "adapters": "Adapters"
+      }
+    },
+    "keyboardShortcutsCheatsheet": {
+      "title": "Keyboard shortcuts",
+      "then": "then",
+      "escToCloseBefore": "Press ",
+      "escToCloseAfter": " to close · Shortcuts are disabled in text fields",
+      "sections": {
+        "inbox": "Inbox",
+        "issueDetail": "Issue detail",
+        "global": "Global"
+      },
+      "labels": {
+        "moveDown": "Move down",
+        "moveUp": "Move up",
+        "collapseSelectedGroup": "Collapse selected group",
+        "expandSelectedGroup": "Expand selected group",
+        "openSelectedItem": "Open selected item",
+        "archiveItem": "Archive item",
+        "markAsRead": "Mark as read",
+        "markAsUnread": "Mark as unread",
+        "quickArchiveBackToInbox": "Quick-archive back to inbox",
+        "goToInbox": "Go to inbox",
+        "focusCommentComposer": "Focus comment composer",
+        "searchCurrentPage": "Search current page or quick search",
+        "newIssue": "New issue",
+        "toggleSidebar": "Toggle sidebar",
+        "togglePanel": "Toggle panel",
+        "showKeyboardShortcuts": "Show keyboard shortcuts"
+      }
+    },
+    "layout": {
+      "skipToMainContent": "Skip to Main Content",
+      "closeSidebar": "Close sidebar"
+    },
+    "markdownEditor": {
+      "rawSourceNotice": "Rich editor unavailable for this markdown. Showing raw source instead.",
+      "retryRichEditor": "Retry rich editor",
+      "dropFile": "Drop file to upload",
+      "dropImage": "Drop image to upload",
+      "labelProject": "Project",
+      "labelUser": "User",
+      "labelSkill": "Skill",
+      "imageUploadFailed": "Image upload failed",
+      "richEditorFailedToLoad": "Rich editor failed to load content"
+    },
+    "pathInstructionsModal": {
+      "title": "How to get a full path",
+      "description": "Paste the absolute path (e.g. <0>{{example}}</0>) into the input field.",
+      "choose": "Choose",
+      "platforms": {
+        "mac": "macOS",
+        "windows": "Windows",
+        "linux": "Linux"
+      },
+      "mac": {
+        "step1": "Open Finder and navigate to the folder.",
+        "step2": "Right-click (or Control-click) the folder.",
+        "step3": "Hold the Option (⌥) key — \"Copy\" changes to \"Copy as Pathname\".",
+        "step4": "Click \"Copy as Pathname\", then paste here.",
+        "tip": "You can also open Terminal, type cd, drag the folder into the terminal window, and press Enter. Then type pwd to see the full path."
+      },
+      "windows": {
+        "step1": "Open File Explorer and navigate to the folder.",
+        "step2": "Click in the address bar at the top — the full path will appear.",
+        "step3": "Copy the path, then paste here.",
+        "tip": "Alternatively, hold Shift and right-click the folder, then select \"Copy as path\"."
+      },
+      "linux": {
+        "step1": "Open a terminal and navigate to the directory with cd.",
+        "step2": "Run pwd to print the full path.",
+        "step3": "Copy the output and paste here.",
+        "tip": "In most file managers, Ctrl+L reveals the full path in the address bar."
+      }
+    },
+    "propertiesPanel": {
+      "title": "Properties"
+    },
+    "scrollToBottom": {
+      "label": "Scroll to bottom"
+    },
+    "sidebarAccountMenu": {
+      "openAccountMenu": "Open account menu",
+      "fallbackName": "Board",
+      "signedIn": "Signed in",
+      "localBoard": "Local workspace board",
+      "badgeAccount": "Account",
+      "badgeLocal": "Local",
+      "version": "Paperclip v{{version}}",
+      "viewProfile": "View profile",
+      "viewProfileDescription": "Open your activity, task, and usage ledger.",
+      "editProfile": "Edit profile",
+      "editProfileDescription": "Update your display name and avatar.",
+      "instanceSettings": "Instance settings",
+      "instanceSettingsDescription": "Jump back to the last settings page you opened.",
+      "documentation": "Documentation",
+      "documentationDescription": "Open Paperclip docs in a new tab.",
+      "switchToLight": "Switch to light mode",
+      "switchToDark": "Switch to dark mode",
+      "appearanceDescription": "Toggle the app appearance.",
+      "signOut": "Sign out",
+      "signingOut": "Signing out...",
+      "signOutDescription": "End this browser session."
+    },
+    "sidebarAgents": {
+      "title": "Agents",
+      "newAgent": "New agent",
+      "agentPausedByBudget": "Agent paused by budget",
+      "liveCount": "{{count}} live"
+    },
+    "sidebarCompanyMenu": {
+      "fallbackCompanyName": "Company",
+      "selectCompany": "Select company",
+      "openMenu": "Open company menu",
+      "openCompanyMenu": "Open {{name}} menu",
+      "invitePeople": "Invite people",
+      "invitePeopleTo": "Invite people to {{name}}",
+      "companySettings": "Company settings",
+      "signOut": "Sign out",
+      "signingOut": "Signing out..."
+    },
+    "sidebarProjects": {
+      "title": "Projects",
+      "newProject": "New project",
+      "projectPausedByBudget": "Project paused by budget"
+    },
+    "swipeToArchive": {
+      "archive": "Archive"
+    },
+    "cloudAccessGate": {
+      "loading": "Loading...",
+      "failedToLoad": "Failed to load app state",
+      "instanceSetupRequired": "Instance setup required",
+      "instanceSetupWithActiveInvite": "No instance admin exists yet. A bootstrap invite is already active. Check your Paperclip startup logs for the first admin invite URL, or run this command to rotate it:",
+      "instanceSetupWithoutInvite": "No instance admin exists yet. Run this command in your Paperclip environment to generate the first admin invite URL:",
+      "noCompanyAccess": "No company access",
+      "noCompanyAccessDescription": "This account is signed in, but it does not have an active company membership or instance-admin access on this Paperclip instance.",
+      "noCompanyAccessHint": "Use a company invite or sign in with an account that already belongs to this org."
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+import type { TFunction } from "i18next";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 interface ShortcutEntry {
@@ -10,42 +12,44 @@ interface ShortcutSection {
   shortcuts: ShortcutEntry[];
 }
 
-const sections: ShortcutSection[] = [
-  {
-    title: "Inbox",
-    shortcuts: [
-      { keys: ["j"], label: "Move down" },
-      { keys: ["↓"], label: "Move down" },
-      { keys: ["k"], label: "Move up" },
-      { keys: ["↑"], label: "Move up" },
-      { keys: ["←"], label: "Collapse selected group" },
-      { keys: ["→"], label: "Expand selected group" },
-      { keys: ["Enter"], label: "Open selected item" },
-      { keys: ["a"], label: "Archive item" },
-      { keys: ["y"], label: "Archive item" },
-      { keys: ["r"], label: "Mark as read" },
-      { keys: ["U"], label: "Mark as unread" },
-    ],
-  },
-  {
-    title: "Issue detail",
-    shortcuts: [
-      { keys: ["y"], label: "Quick-archive back to inbox" },
-      { keys: ["g", "i"], label: "Go to inbox" },
-      { keys: ["g", "c"], label: "Focus comment composer" },
-    ],
-  },
-  {
-    title: "Global",
-    shortcuts: [
-      { keys: ["/"], label: "Search current page or quick search" },
-      { keys: ["c"], label: "New issue" },
-      { keys: ["["], label: "Toggle sidebar" },
-      { keys: ["]"], label: "Toggle panel" },
-      { keys: ["?"], label: "Show keyboard shortcuts" },
-    ],
-  },
-];
+function buildSections(t: TFunction): ShortcutSection[] {
+  return [
+    {
+      title: t("sharedUi.keyboardShortcutsCheatsheet.sections.inbox"),
+      shortcuts: [
+        { keys: ["j"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.moveDown") },
+        { keys: ["↓"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.moveDown") },
+        { keys: ["k"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.moveUp") },
+        { keys: ["↑"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.moveUp") },
+        { keys: ["←"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.collapseSelectedGroup") },
+        { keys: ["→"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.expandSelectedGroup") },
+        { keys: ["Enter"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.openSelectedItem") },
+        { keys: ["a"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.archiveItem") },
+        { keys: ["y"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.archiveItem") },
+        { keys: ["r"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.markAsRead") },
+        { keys: ["U"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.markAsUnread") },
+      ],
+    },
+    {
+      title: t("sharedUi.keyboardShortcutsCheatsheet.sections.issueDetail"),
+      shortcuts: [
+        { keys: ["y"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.quickArchiveBackToInbox") },
+        { keys: ["g", "i"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.goToInbox") },
+        { keys: ["g", "c"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.focusCommentComposer") },
+      ],
+    },
+    {
+      title: t("sharedUi.keyboardShortcutsCheatsheet.sections.global"),
+      shortcuts: [
+        { keys: ["/"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.searchCurrentPage") },
+        { keys: ["c"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.newIssue") },
+        { keys: ["["], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.toggleSidebar") },
+        { keys: ["]"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.togglePanel") },
+        { keys: ["?"], label: t("sharedUi.keyboardShortcutsCheatsheet.labels.showKeyboardShortcuts") },
+      ],
+    },
+  ];
+}
 
 function KeyCap({ children }: { children: string }) {
   return (
@@ -56,6 +60,8 @@ function KeyCap({ children }: { children: string }) {
 }
 
 export function KeyboardShortcutsCheatsheetContent() {
+  const { t } = useTranslation();
+  const sections = buildSections(t);
   return (
     <>
       <div className="divide-y divide-border border-t border-border">
@@ -74,7 +80,7 @@ export function KeyboardShortcutsCheatsheetContent() {
                   <div className="flex items-center gap-1">
                     {shortcut.keys.map((key, i) => (
                       <span key={key} className="flex items-center gap-1">
-                        {i > 0 && <span className="text-xs text-muted-foreground">then</span>}
+                        {i > 0 && <span className="text-xs text-muted-foreground">{t("sharedUi.keyboardShortcutsCheatsheet.then")}</span>}
                         <KeyCap>{key}</KeyCap>
                       </span>
                     ))}
@@ -87,7 +93,9 @@ export function KeyboardShortcutsCheatsheetContent() {
       </div>
       <div className="border-t border-border px-5 py-3">
         <p className="text-xs text-muted-foreground">
-          Press <KeyCap>Esc</KeyCap> to close &middot; Shortcuts are disabled in text fields
+          {t("sharedUi.keyboardShortcutsCheatsheet.escToCloseBefore", { defaultValue: "Press " })}
+          <KeyCap>Esc</KeyCap>
+          {t("sharedUi.keyboardShortcutsCheatsheet.escToCloseAfter", { defaultValue: " to close · Shortcuts are disabled in text fields" })}
         </p>
       </div>
     </>
@@ -101,11 +109,12 @@ export function KeyboardShortcutsCheatsheet({
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }) {
+  const { t } = useTranslation();
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-md gap-0 p-0 overflow-hidden" showCloseButton={false}>
         <DialogHeader className="px-5 pt-5 pb-3">
-          <DialogTitle className="text-base">Keyboard shortcuts</DialogTitle>
+          <DialogTitle className="text-base">{t("sharedUi.keyboardShortcutsCheatsheet.title")}</DialogTitle>
         </DialogHeader>
         <KeyboardShortcutsCheatsheetContent />
       </DialogContent>

@@ -1,4 +1,6 @@
 import { AlertTriangle, RotateCcw, TimerReset } from "lucide-react";
+import { Trans, useTranslation } from "react-i18next";
+import type { TFunction } from "i18next";
 import type { DevServerHealthStatus } from "../api/health";
 
 function formatRelativeTimestamp(value: string | null): string | null {
@@ -16,21 +18,29 @@ function formatRelativeTimestamp(value: string | null): string | null {
   return `${deltaDays}d ago`;
 }
 
-function describeReason(devServer: DevServerHealthStatus): string {
+function describeReason(devServer: DevServerHealthStatus, t: TFunction): string {
   if (devServer.reason === "backend_changes_and_pending_migrations") {
-    return "backend files changed and migrations are pending";
+    return t("sharedUi.devRestartBanner.reasonBackendAndMigrations");
   }
   if (devServer.reason === "pending_migrations") {
-    return "pending migrations need a fresh boot";
+    return t("sharedUi.devRestartBanner.reasonPendingMigrations");
   }
-  return "backend files changed since this server booted";
+  return t("sharedUi.devRestartBanner.reasonBackendChanged");
 }
 
 export function DevRestartBanner({ devServer }: { devServer?: DevServerHealthStatus }) {
+  const { t } = useTranslation();
   if (!devServer?.enabled || !devServer.restartRequired) return null;
 
   const changedAt = formatRelativeTimestamp(devServer.lastChangedAt);
   const sample = devServer.changedPathsSample.slice(0, 3);
+  const extraChanged = devServer.changedPathCount > sample.length
+    ? devServer.changedPathCount - sample.length
+    : 0;
+  const pendingSample = devServer.pendingMigrations.slice(0, 2);
+  const extraPending = devServer.pendingMigrations.length > 2
+    ? devServer.pendingMigrations.length - 2
+    : 0;
 
   return (
     <div className="border-b border-amber-300/60 bg-amber-50 text-amber-950 dark:border-amber-500/25 dark:bg-amber-500/10 dark:text-amber-100">
@@ -38,28 +48,28 @@ export function DevRestartBanner({ devServer }: { devServer?: DevServerHealthSta
         <div className="min-w-0">
           <div className="flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.18em]">
             <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
-            <span>Restart Required</span>
+            <span>{t("sharedUi.devRestartBanner.restartRequired")}</span>
             {devServer.autoRestartEnabled ? (
               <span className="rounded-full bg-amber-900/10 px-2 py-0.5 text-[10px] tracking-[0.14em] dark:bg-amber-100/10">
-                Auto-Restart On
+                {t("sharedUi.devRestartBanner.autoRestartOn")}
               </span>
             ) : null}
           </div>
           <p className="mt-1 text-sm">
-            {describeReason(devServer)}
-            {changedAt ? ` · updated ${changedAt}` : ""}
+            {describeReason(devServer, t)}
+            {changedAt ? t("sharedUi.devRestartBanner.updatedSuffix", { relative: changedAt }) : ""}
           </p>
           <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-amber-900/80 dark:text-amber-100/75">
             {sample.length > 0 ? (
               <span>
-                Changed: {sample.join(", ")}
-                {devServer.changedPathCount > sample.length ? ` +${devServer.changedPathCount - sample.length} more` : ""}
+                {t("sharedUi.devRestartBanner.changedPrefix", { paths: sample.join(", ") })}
+                {extraChanged > 0 ? t("sharedUi.devRestartBanner.moreSuffix", { count: extraChanged }) : ""}
               </span>
             ) : null}
             {devServer.pendingMigrations.length > 0 ? (
               <span>
-                Pending migrations: {devServer.pendingMigrations.slice(0, 2).join(", ")}
-                {devServer.pendingMigrations.length > 2 ? ` +${devServer.pendingMigrations.length - 2} more` : ""}
+                {t("sharedUi.devRestartBanner.pendingMigrationsPrefix", { paths: pendingSample.join(", ") })}
+                {extraPending > 0 ? t("sharedUi.devRestartBanner.moreSuffix", { count: extraPending }) : ""}
               </span>
             ) : null}
           </div>
@@ -69,17 +79,22 @@ export function DevRestartBanner({ devServer }: { devServer?: DevServerHealthSta
           {devServer.waitingForIdle ? (
             <div className="inline-flex items-center gap-2 rounded-full bg-amber-900/10 px-3 py-1.5 dark:bg-amber-100/10">
               <TimerReset className="h-3.5 w-3.5" />
-              <span>Waiting for {devServer.activeRunCount} live run{devServer.activeRunCount === 1 ? "" : "s"} to finish</span>
+              <span>{t("sharedUi.devRestartBanner.waitingForLiveRuns", { count: devServer.activeRunCount })}</span>
             </div>
           ) : devServer.autoRestartEnabled ? (
             <div className="inline-flex items-center gap-2 rounded-full bg-amber-900/10 px-3 py-1.5 dark:bg-amber-100/10">
               <RotateCcw className="h-3.5 w-3.5" />
-              <span>Auto-restart will trigger when the instance is idle</span>
+              <span>{t("sharedUi.devRestartBanner.autoRestartTrigger")}</span>
             </div>
           ) : (
             <div className="inline-flex items-center gap-2 rounded-full bg-amber-900/10 px-3 py-1.5 dark:bg-amber-100/10">
               <RotateCcw className="h-3.5 w-3.5" />
-              <span>Restart <code>pnpm dev:once</code> after the active work is safe to interrupt</span>
+              <span>
+                <Trans
+                  i18nKey="sharedUi.devRestartBanner.restartHint"
+                  components={{ code: <code /> }}
+                />
+              </span>
             </div>
           )}
         </div>
